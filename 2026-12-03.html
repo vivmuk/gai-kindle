@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>GAI Insights — Thursday, December 3, 2026</title>
+<style>
+  html { background: #ffffff; }
+  body {
+    margin: 0; padding: 0 16px 64px 16px;
+    background: #ffffff; color: #000000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px; line-height: 1.65;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 28px 0 4px 0; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 40px 0 10px 0; border-top: 3px solid #000000; padding-top: 22px; }
+  h3 { font-size: 21px; line-height: 1.35; margin: 34px 0 6px 0; }
+  h4 { font-size: 19px; margin: 20px 0 6px 0; }
+  ul { margin: 6px 0 14px 0; padding-left: 26px; }
+  li { margin: 0 0 10px 0; }
+  a { color: #003399; text-decoration: underline; }
+  .sub { font-size: 19px; margin: 0 0 6px 0; }
+  .readlink { display: inline-block; padding: 10px 4px; min-height: 44px; font-size: 19px; font-weight: bold; }
+  .toplink { display: inline-block; padding: 10px 4px; min-height: 44px; }
+  .contents a { display: block; padding: 9px 2px; min-height: 40px; }
+  .contents li { margin: 0 0 2px 0; }
+  .dayhead { border-top: 3px solid #000000; margin-top: 48px; padding-top: 10px; }
+  .art { border-top: 1px solid #000000; margin-top: 30px; padding-top: 8px; }
+  .sizer { margin: 18px 0 6px 0; }
+  .sizer button {
+    font-family: Georgia, serif; font-size: 19px;
+    padding: 10px 18px; margin: 0 8px 8px 0; min-height: 48px; min-width: 64px;
+    background: #ffffff; color: #000000; border: 2px solid #000000;
+  }
+  .note { border: 2px solid #000000; padding: 4px 16px 8px 16px; margin: 20px 0; }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #111111; color: #f2f2f2; }
+    a { color: #9db8ff; }
+    h2, .dayhead { border-top-color: #f2f2f2; }
+    .art { border-top-color: #f2f2f2; }
+    .note { border-color: #f2f2f2; }
+    .sizer button { background: #111111; color: #f2f2f2; border-color: #f2f2f2; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Thursday, December 3, 2026</h1>
+<div class="sub">6 articles — GAI Insights, Kindle edition</div>
+<a class="toplink" href="index.html">&larr; All days</a>
+<h2 id="contents">Today's articles</h2>
+<div class="contents">
+<ul>
+  <li><a href="#a303">Initial Assessment of Anthropic’s Findings on Lattice Cryptography</a></li>
+  <li><a href="#a304">How to Flatten Your Organization in the AI Era</a></li>
+  <li><a href="#a305">Introducing Amazon Ergo</a></li>
+  <li><a href="#a306">The Organizational AI Gap</a></li>
+  <li><a href="#a307">How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy</a></li>
+  <li><a href="#a308">From Robot-Use To Robot-Dev Agents</a></li>
+</ul>
+</div>
+<div class="art">
+<h3 id="a303">Initial Assessment of Anthropic’s Findings on Lattice Cryptography</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article assesses Anthropic&#x27;s disclosed mathematical results on lattice cryptography, distinguishing between structured module lattices (which underlie NIST&#x27;s ML-KEM and ML-DSA standards) and unstructured lattices (used in less efficient but potentially more attack-resistant systems).</li>
+  <li>Anthropic&#x27;s central claim is a quantum quasi-polynomial-time algorithm targeting certain module-lattice problems, including versions of Ring- and Module-LWE.</li>
+  <li>Critically, the authors note the attack currently requires vastly more computation than the best known classical attacks — described as &quot;galactic&quot; in scale — and demands expensive large-scale quantum computation.</li>
+  <li>Its significance is primarily asymptotic: if standards were scaled up in specific ways, their quantum security would degrade more slowly than previously believed.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>The attack is asymptotically significant but practically irrelevant today</strong>: Anthropic&#x27;s quantum algorithm exploits algebraic structure in module lattices, but its computational cost is &quot;galactic&quot; — far beyond practical reach even for the smallest parameter sets. This distinction between asymptotic and practical security is crucial for calibrating risk responses.</li>
+  <li><strong>Structured vs. unstructured lattices diverge in vulnerability</strong>: The attack targets structured module lattices while leaving unstructured lattices untouched, actually strengthening their theoretical foundation. This suggests architectural diversity in cryptographic design is a genuine security asset, not just a theoretical nicety.</li>
+  <li><strong>Proactive disclosure and collaboration are essential</strong>: The article emphasizes responsible disclosure by frontier AI labs and urges ongoing collaboration, including sharing what was tried, which systems resisted attack, and the effort devoted to each. This models a mature approach to AI-driven security research.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders — CEOs, CTOs, and innovation directors — this article offers several actionable insights.</li>
+  <li>First, it demonstrates that frontier AI capabilities can now meaningfully contribute to cryptanalysis, meaning AI strategy should include investment in security research as a competitive differentiator and risk-management tool.</li>
+  <li>Second, the findings underscore the importance of cryptographic agility: leaders should design systems with replaceable cryptographic components rather than locking in single standards.</li>
+  <li>Third, the recommendation to adopt highest security levels and hybrid schemes translates directly into procurement and architecture decisions for organizations handling sensitive data.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has several limitations.</li>
+  <li>First, it is an initial assessment based on a single lab&#x27;s disclosed findings; independent verification and replication of Anthropic&#x27;s results are not yet available, leaving room for error or overstatement.</li>
+  <li>Second, the analysis focuses heavily on asymptotic behavior while acknowledging that practical improvements to the attack are &quot;reasonable to expect&quot; — yet it does not quantify the likelihood or potential timeline of such improvements, limiting its usefulness for risk planning.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>This article provides a measured, technically rigorous assessment of Anthropic&#x27;s lattice cryptography findings, distinguishing asymptotic theoretical advances from practical security threats.</li>
+  <li>Its core takeaways — that current NIST standards remain secure, that unstructured lattices show resilience, and that proactive collaboration is essential — offer a balanced framework for AI leadership.</li>
+</ul>
+<a class="readlink" href="https://cirg.org/statements/1/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a304">How to Flatten Your Organization in the AI Era</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article opens by observing that executives periodically declare their org charts too layered and attempt flattening under various banners — job enrichment, reengineering, agile, design thinking, holacracy — with the same justifications: fewer managers, lower costs, faster decisions, and more innovation.</li>
+  <li>The authors&#x27; core argument, signaled by the subtitle (&quot;Five principles for eliminating management layers without making a mess&quot;), is that AI-era flattening differs from past attempts because AI can now perform much of the coordination, monitoring, information-routing, and decision-support work that middle managers traditionally handled.</li>
+  <li>Rather than a naive &quot;delete the layers&quot; approach, the authors propose a disciplined set of principles for removing management tiers while preserving accountability, decision quality, and employee well-being.</li>
+  <li>The piece positions AI not as a replacement for leadership but as an enabler of leaner, more autonomous structures — provided organizations redesign roles, incentives, and information flows deliberately.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Flattening is a recurring, often failed, cycle — but AI changes the underlying economics.</strong> Past flattening efforts (reengineering, holacracy) collapsed because coordination costs overwhelmed the savings. AI&#x27;s ability to automate status reporting, routing, and decision support removes the core friction that previously forced hierarchy back in.</li>
+  <li><strong>AI absorbs managerial coordination work, not just operational work.</strong> The distinctive insight is that AI&#x27;s highest-value organizational role may be replacing the <em>transactional</em> parts of management — scheduling, monitoring, escalation, information synthesis — freeing human leaders to focus on judgment, culture, and ambiguous problems.</li>
+  <li><strong>Flattening requires deliberate redesign, not just layer removal.</strong> The &quot;five principles&quot; emphasize that eliminating managers without re-engineering roles, decision rights, and accountability mechanisms creates chaos. Structure must be rebuilt around AI-augmented workflows, not merely subtracted.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For CEOs, CTOs, and innovation directors, the article offers a strategic playbook with clear implications. <strong>Strategy:</strong> Leaders should audit their org charts for &quot;coordination-heavy&quot; middle layers — the tiers whose primary job is routing information and monitoring output — as prime candidates for AI absorption, rather than blanket headcount cuts. <strong>Opportunity:</strong> Flattening can compress decision latency, a genuine competitive advantage in fast-moving markets, and can reduce fixed cost structures. <strong>Challenge:</strong> The hard part is cultural and political — middle managers often resist their own obsolescence, and removing layers without redefining accountability invites blame-shifting and decision paralysis.</li>
+  <li>Leaders must invest in AI literacy, redesign incentive systems away from &quot;span of control&quot; metrics, and communicate a credible vision where AI augments rather than merely displaces people.</li>
+  <li>The authors implicitly warn against treating flattening as a cost-cutting exercise; done poorly, it destroys institutional memory and creates overload for remaining staff.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The most significant limitation is accessibility: the full article is paywalled, so the &quot;five principles&quot; and supporting evidence cannot be fully evaluated here — a transparency gap for practitioners seeking actionable detail.</li>
+  <li>Beyond that, the framing risks overstating AI&#x27;s readiness for managerial judgment tasks; current systems still struggle with context, nuance, and accountability, and &quot;AI as manager&quot; raises unresolved questions about liability and error handling.</li>
+  <li>The authors may underweight the human costs: flattening historically increases burnout, reduces promotion pathways, and concentrates power in fewer hands.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>Hinds and Sutton offer a timely, credible argument that AI finally makes organizational flattening feasible — but only with disciplined redesign, not naive layer removal.</li>
+  <li>The article&#x27;s significance lies in reframing AI&#x27;s organizational role from task automation to management absorption, a shift with profound strategic implications.</li>
+</ul>
+<a class="readlink" href="https://hbr.org/2027/01/how-to-flatten-your-organization-in-the-ai-era?tpcc=orgsocial_edit&amp;utm_campaign=hbr&amp;utm_medium=social&amp;utm_source=facebook,twitter">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a305">Introducing Amazon Ergo</h3>
+<h4>What it says</h4>
+<ul>
+  <li>Amazon Ergo is introduced as an agentic reasoning model optimized for enterprise agent and software development tasks, released as a fully open-weights model to give customers control over deployment and customization.</li>
+  <li>The article reports strong benchmark performance: Ergo ranks first among U.S. open-weights models on all seven reported coding benchmarks and first or second among all open-weights models compared.</li>
+  <li>Key results include a DeepSWE score of 74.2%, FrontierSWE v2 at 31.5%, and Terminal-Bench 4.0 at 46.2%.</li>
+  <li>On Amazon&#x27;s held-out internal benchmark (FMR-Bench), Ergo outperforms all open-weights models and previous-generation proprietary models (GPT-5.5, Opus 4.8), though it trails current-generation closed models like Opus 5.5 and GPT-6 Astra.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Open-Weights as a Strategic Differentiator</strong>: Ergo&#x27;s fully open-weights release addresses enterprise demand for control, customization, and on-premises deployment. This positions open-weights as a competitive lever against closed frontier models, enabling organizations to retain data sovereignty while accessing frontier capability.</li>
+  <li><strong>Performance-Efficiency Tradeoff Optimization</strong>: Ergo demonstrates that frontier-competitive performance can be achieved at significantly lower cost and latency (50% faster, 10% cheaper than Kimi K3.1 Pro). This challenges the assumption that top-tier capability requires premium compute expenditure, making frontier AI economically accessible at scale.</li>
+  <li><strong>Real-World Validation via Held-Out Tasks</strong>: Amazon&#x27;s use of held-out internal tasks (retail, chip design, customer support) as evaluation benchmarks provides more objective, business-relevant performance signals than public benchmarks alone. This represents a methodological advance in model evaluation, prioritizing practical utility over leaderboard optimization.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders, Ergo&#x27;s release signals several strategic imperatives. <strong>Cost architecture</strong>: The 10% cost reduction and 50% speed improvement per task directly impact unit economics for AI-driven services—CEOs and CTOs should model how such efficiency gains transform ROI on AI investments at production scale. <strong>Open-weights strategy</strong>: Innovation directors should evaluate whether open-weights models like Ergo can replace or complement proprietary models for sensitive workloads, balancing control and customization against the performance gap with closed frontier models (Ergo trails Opus 5.5 by ~20 points on FMR-Bench). <strong>Agentic workflow adoption</strong>: The demonstrated autonomous multi-step task execution (design-doc-to-feature, email triage) suggests enterprises can automate increasingly complex workflows, but leaders must address governance, verification, and human oversight mechanisms. <strong>Vendor diversification</strong>: The competitive landscape (Kimi, GLM, Mistral, Amazon) offers leaders leverage in procurement negotiations and reduces lock-in risk.</li>
+  <li>Key challenges include managing the performance gap for high-stakes tasks, ensuring reproducibility of open-weights deployments, and building internal evaluation frameworks aligned with business outcomes rather than public benchmarks.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article exhibits several limitations. <strong>Benchmark selection bias</strong>: Amazon selected benchmarks favorable to Ergo&#x27;s strengths (coding, agentic tasks) while the significant gap on Terminal-Bench Science 0.1 (21.3 vs.</li>
+  <li>GPT-6 Astra&#x27;s 67.9) receives minimal discussion—suggesting selective reporting. <strong>Self-evaluation concerns</strong>: FMR-Bench is Amazon&#x27;s internal benchmark, and unmarked results are &quot;our runs,&quot; raising questions about evaluation objectivity and reproducibility. <strong>Missing safety and alignment data</strong>: The article omits discussion of safety evaluations, jailbreak resistance, hallucination rates, or bias testing—critical considerations for enterprise deployment. <strong>Limited generalizability</strong>: Demonstrations focus on coding and interactive demos; performance on broader enterprise tasks (legal, HR, strategic analysis) remains unvalidated. <strong>No comparison methodology disclosure</strong>: Details on compute, inference infrastructure, and evaluation protocols are absent, limiting independent verification.</li>
+  <li>Future research should include third-party audits, standardized safety evaluations, broader task diversity, and transparent cost-per-task methodology.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>Amazon Ergo represents a significant strategic move in the AI landscape, demonstrating that open-weights models can achieve frontier-competitive performance in agentic and software engineering domains at substantially lower cost and latency.</li>
+  <li>Its release accelerates the open-weights movement, intensifies competitive dynamics with both US and Chinese labs, and provides enterprises with greater control and economic accessibility.</li>
+</ul>
+<a class="readlink" href="https://www.aboutamazon.com/amazon-ergo?_bhlid=f3ee913e50845363c5952fd0e69952d5a843432d">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a306">The Organizational AI Gap</h3>
+<h4>What it says</h4>
+<ul>
+  <li>Mollick opens with a recurring observation: inside AI-forward companies, small teams of two or three people have quietly become 10–100x more productive, completing in weeks what departments of dozens spent months on—while triggering political infighting and organizational strain rather than company-wide booms.</li>
+  <li>The capability curve keeps steepening (he cites a mathematician using Anthropic&#x27;s newest model proving the Riemann Hypothesis, decades ahead of expert predictions), yet organizations cannot absorb this capability.</li>
+  <li>The root cause, he argues, is that AI is single-player: 10,000 employees with powerful AIs simply have 10,000 private accounts, with no organizational advantage.</li>
+  <li>To address this, Mollick and Lilach Mollick propose a 2x2 framework with two dimensions—AI as entity vs.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>The single-player/multiplayer mismatch</strong>: AI&#x27;s design assumes one person directing one AI, but organizations exist to be more than the sum of their parts. This mismatch explains why hyper-productive individuals don&#x27;t translate into organizational gains—a critical insight for why AI adoption stalls at scale.</li>
+  <li><strong>AI teammates fail at social and hierarchical nuance</strong>: Drawing on a Google study of AI agents embedded in real teams, Mollick shows AIs miss unwritten social rules—sharing unfinished drafts, escalating minor issues to senior leaders, and triggering human expectations of &quot;feelings.&quot; This highlights that technical capability is insufficient for organizational integration.</li>
+  <li><strong>The 2x2 multiplayer framework</strong>: By distinguishing AI-as-entity vs. AI-as-tool and sustaining vs. disruptive approaches, Mollick provides a strategic taxonomy (teammate, skills, dark/twilight factories, organizational OS) that leaders can use to decide how to deploy AI—moving beyond ad-hoc individual use toward deliberate organizational design.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For CEOs, CTOs, and innovation directors, the article reframes AI strategy from &quot;deploy tools&quot; to &quot;redesign coordination.&quot; The most urgent implication is that leaders must decide which quadrant(s) to invest in deliberately, rather than letting adoption happen chaotically.</li>
+  <li>The &quot;skills&quot; quadrant offers a pragmatic, sustaining path: codify organizational knowledge into a governed skill library, but Mollick warns this requires the &quot;Leadership, Lab, and Crowd&quot; triad—leadership to set purpose, a lab to test and maintain skills, and the crowd to identify what&#x27;s worth codifying.</li>
+  <li>The challenge is governance: too many skills create unusable libraries; too much approval throttles innovation.</li>
+  <li>For the &quot;teammate&quot; quadrant, leaders must define clear roles for AI agents, establish norms for when AI joins group work, and address trust and loyalty questions (whose interests does the AI serve?).</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article&#x27;s primary limitation is that the content is truncated—the &quot;dark and twilight factories&quot; and &quot;organizational operating system&quot; quadrants are referenced but not fully developed, leaving the framework incomplete.</li>
+  <li>Methodologically, Mollick relies heavily on anecdotal executive conversations and a few studies (Google&#x27;s field study, Stanford&#x27;s benchmark), which may not generalize across industries, company sizes, or cultural contexts.</li>
+  <li>He underweights several considerations: the cost and infrastructure burden of enterprise AI deployment (compute, data governance, security), regulatory and compliance constraints (especially in finance and healthcare), and the human cost of disruption—layoffs, reskilling failures, and psychological impacts on workers.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>Mollick&#x27;s article is a timely and valuable contribution, reframing AI strategy from individual productivity to organizational coordination.</li>
+  <li>Its core insight—that single-player AI cannot unlock multiplayer value without deliberate design—is essential for leaders, and the 2x2 framework provides a useful strategic vocabulary.</li>
+</ul>
+<a class="readlink" href="https://www.oneusefulthing.org/p/the-organizational-ai-gap">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a307">How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article addresses a production problem: native search grounding—where a model provider&#x27;s API invokes its own search stack and stitches results into generation—creates opacity and coupling that become liabilities when the model call is one node in a larger pipeline.</li>
+  <li>DoorDash identified three pain points: lack of control (no seam between reasoning and grounding), no reuse (duplicate searches for identical queries), and poor observability (invisible cost/latency, broken output contracts).</li>
+  <li>DSG solves this by introducing a shared, MCP-compatible gateway that sits between agents, reasoning models, and a registry of pluggable search providers (Serper, BrightData, Firecrawl, Exa, Tavily).</li>
+  <li>The gateway normalizes queries, checks exact and semantic caches before hitting live providers, walks a fallback chain on errors, and returns normalized, source-aware structured tool responses.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Decoupling reasoning from retrieval is a strategic architectural choice, not just an optimization.</strong> By separating the reasoning model from the grounding backend, DoorDash made both independently swappable. This is significant because reasoning models and search providers evolve at different speeds, and coupling them forces costly re-integration whenever either changes.</li>
+  <li><strong>Search-induced verbosity is a real, measurable failure mode.</strong> The finding that native search caused models to violate explicit output contracts (78.1% on HotpotQA) reveals that enabling search changes model behavior, not just knowledge. Returning evidence as a structured tool response rather than inside the generation stream preserves parseability—critical when LLM calls are intermediate pipeline nodes.</li>
+  <li><strong>Caching and provider abstraction create compounding, tunable economics.</strong> The shared gateway&#x27;s exact and semantic caches (99.4% warm hit rate) and configurable retrieval depth (a 6.2-point accuracy gain from depth 2 to 6 on SimpleQA) turn cost, latency, and quality into per-workload configuration decisions rather than inherited vendor defaults.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders—CEOs, CTOs, and innovation directors—this article offers a concrete playbook for cost governance and architectural resilience.</li>
+  <li>The most immediate strategic takeaway is that LLM cost is not a fixed input but a tunable variable: by inserting a control layer between reasoning and retrieval, leaders can reduce search spend by an order of magnitude without sacrificing quality.</li>
+  <li>This directly addresses the &quot;AI cost crisis&quot; many enterprises face when scaling agentic workloads.</li>
+  <li>The architecture also supports vendor risk management.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has several notable limitations.</li>
+  <li>First, the cost figures exclude model inference costs, which remain the dominant expense in most LLM pipelines; the &quot;98% reduction&quot; applies only to the search-provider component, and the authors could have clarified the total-cost-of-ownership picture.</li>
+  <li>Second, the evaluation is heavily weighted toward single-hop lookup and classification tasks (QIU, SimpleQA, FreshQA); the authors admit multi-hop reasoning benefits less, but they don&#x27;t quantify how much less or explore iterative retrieval designs in depth.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>DoorDash&#x27;s DSG article is a significant contribution to AI infrastructure strategy, demonstrating that decoupling reasoning from retrieval can deliver order-of-magnitude cost savings without sacrificing accuracy.</li>
+  <li>Its core lessons—that grounding should be a tunable routing decision, that structured tool boundaries preserve output contracts, and that shared caching compounds across workloads—offer a practical playbook for AI leaders managing cost, vendor risk, and scalability.</li>
+</ul>
+<a class="readlink" href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a308">From Robot-Use To Robot-Dev Agents</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The core argument is that existing &quot;robot-use agents&quot; rely on System 2 reasoning at runtime, causing pauses when the agent must plan or revise mid-task—unacceptable for real-time tasks like air hockey or juggling.</li>
+  <li>The authors propose &quot;robot-dev agents&quot; that reason during development but stay out of the control loop during deployment.</li>
+  <li>They build <strong>Cléo</strong>, which reconstructs a real scene in simulation (agentic real2sim), generates training data with zero task-specific human demos (using privileged state, controllers, or RL), trains a student policy (π0.5 or Qwen3.6-35B-A3B with NAT action tokens), and iteratively refines both simulation and data through DAgger-style loops.</li>
+  <li>Results show pickup success improving from 14.3% to 94.3% in simulation and 18.3% to 88.3% on real robots, with inference times ~45ms versus ~74 seconds for direct agent control—a ~200× speedup.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Separation of reasoning from control</strong>: The agent reasons during development; a fast policy runs at deployment. This decouples deliberative System 2 thinking from real-time System 1 responsiveness, achieving both generality and agility.</li>
+  <li><strong>Zero task-specific human demos via simulation</strong>: By rebuilding scenes in simulation with privileged state, Cléo generates unlimited training data autonomously. This is transformative because human teleoperation is expensive, error-prone, and impossible for complex systems like six-arm robots.</li>
+  <li><strong>Iterative self-improvement loops</strong>: Cléo identifies policy failures, refines simulation fidelity and DAgger data, and retrains. This closed-loop process narrows the sim-to-real gap (from 18.3% to 88.3% real-robot success) without human intervention.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders (CEOs, CTOs, innovation directors), this paradigm offers strategic advantages: <strong>cost reduction</strong> by eliminating expensive human demonstration collection; <strong>scalability</strong> since simulation-based training amortizes agent search across executions; and <strong>deployment speed</strong> with fixed-cost inference.</li>
+  <li>The architecture also enables a &quot;software-defined robotics&quot; model where policies are iteratively improved like software releases.</li>
+  <li>Key challenges include: managing the complexity of building accurate simulations (deformable objects remain unsolved), hardware investment (multiple RTX 5090s), and the need for frontier coding agents capable of autonomous debugging.</li>
+  <li>Leaders should invest in simulation fidelity, agentic coding infrastructure, and evaluation harnesses.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The authors acknowledge deformable objects (rope, paper) resist accurate simulation.</li>
+  <li>However, several gaps remain: <strong>evaluation breadth</strong>—tasks are relatively narrow (pickup, manipulation); <strong>generalization</strong>—unseen objects were tested, but scene diversity is limited; <strong>safety and failure modes</strong>—no discussion of what happens when the deployed policy encounters out-of-distribution states, or how the decision model handles ambiguity; <strong>compute costs</strong>—the iterative loops and multiple GPUs are expensive, with no cost-benefit analysis versus human demos; <strong>potential bias</strong>—results may favor tasks amenable to simulation, and the &quot;zero human demos&quot; claim obscures significant human engineering of the simulation-building process itself.</li>
+  <li>Future research should address safety guarantees, broader task distributions, cost benchmarking, and robustness to sim-to-real edge cases.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The article presents a compelling paradigm shift: moving AI from operating robots to developing them.</li>
+  <li>By separating deliberative reasoning from real-time control and leveraging simulation-based self-improvement, Cléo achieves both agility and generality with zero human demos.</li>
+</ul>
+<a class="readlink" href="https://cleo.blog/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div><a class="toplink" href="2026-12-02.html">&larr; Wednesday, December 2, 2026</a> | <a class="toplink" href="index.html">All days</a> | <a class="toplink" href="2026-12-04.html">Friday, December 4, 2026 &rarr;</a></div>
+
+</div>
+<script>
+(function () {
+  var sizes = [17, 19, 21, 24, 27];
+  var idx = 1;
+  function apply() { document.body.style.fontSize = sizes[idx] + 'px'; }
+  var small = document.getElementById('btn-small');
+  var big = document.getElementById('btn-big');
+  if (small) { small.onclick = function () { if (idx > 0) { idx--; apply(); } }; }
+  if (big) { big.onclick = function () { if (idx < sizes.length - 1) { idx++; apply(); } }; }
+})();
+</script>
+</body>
+</html>
