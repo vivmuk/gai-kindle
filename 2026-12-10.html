@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>GAI Insights — Thursday, December 10, 2026</title>
+<style>
+  html { background: #ffffff; }
+  body {
+    margin: 0; padding: 0 16px 64px 16px;
+    background: #ffffff; color: #000000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px; line-height: 1.65;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 28px 0 4px 0; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 40px 0 10px 0; border-top: 3px solid #000000; padding-top: 22px; }
+  h3 { font-size: 21px; line-height: 1.35; margin: 34px 0 6px 0; }
+  h4 { font-size: 19px; margin: 20px 0 6px 0; }
+  ul { margin: 6px 0 14px 0; padding-left: 26px; }
+  li { margin: 0 0 10px 0; }
+  a { color: #003399; text-decoration: underline; }
+  .sub { font-size: 19px; margin: 0 0 6px 0; }
+  .readlink { display: inline-block; padding: 10px 4px; min-height: 44px; font-size: 19px; font-weight: bold; }
+  .toplink { display: inline-block; padding: 10px 4px; min-height: 44px; }
+  .contents a { display: block; padding: 9px 2px; min-height: 40px; }
+  .contents li { margin: 0 0 2px 0; }
+  .dayhead { border-top: 3px solid #000000; margin-top: 48px; padding-top: 10px; }
+  .art { border-top: 1px solid #000000; margin-top: 30px; padding-top: 8px; }
+  .sizer { margin: 18px 0 6px 0; }
+  .sizer button {
+    font-family: Georgia, serif; font-size: 19px;
+    padding: 10px 18px; margin: 0 8px 8px 0; min-height: 48px; min-width: 64px;
+    background: #ffffff; color: #000000; border: 2px solid #000000;
+  }
+  .note { border: 2px solid #000000; padding: 4px 16px 8px 16px; margin: 20px 0; }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #111111; color: #f2f2f2; }
+    a { color: #9db8ff; }
+    h2, .dayhead { border-top-color: #f2f2f2; }
+    .art { border-top-color: #f2f2f2; }
+    .note { border-color: #f2f2f2; }
+    .sizer button { background: #111111; color: #f2f2f2; border-color: #f2f2f2; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Thursday, December 10, 2026</h1>
+<div class="sub">6 articles — GAI Insights, Kindle edition</div>
+<a class="toplink" href="index.html">&larr; All days</a>
+<h2 id="contents">Today's articles</h2>
+<div class="contents">
+<ul>
+  <li><a href="#a329">State of AI, 2026</a></li>
+  <li><a href="#a330">From Human-in-loop to Human-in-control</a></li>
+  <li><a href="#a331">Unhobbling agent harnesses</a></li>
+  <li><a href="#a332">How Mazda and OpenAI are rethinking automotive design with Astra</a></li>
+  <li><a href="#a333">Attackers Have Found a New Target: Your Own AI</a></li>
+  <li><a href="#a334">Product Velocity is the New Pipeline</a></li>
+</ul>
+</div>
+<div class="art">
+<h3 id="a329">State of AI, 2026</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The report documents a year of unprecedented acceleration in AI usage.</li>
+  <li>Total tokens processed grew 25× year-over-year, from 127 trillion to 3.13 quadrillion, driven by two forces: the advent of truly autonomous agents and the maturation of open-weight models.</li>
+  <li>Agents overtook humans in token consumption on February 6, 2026, and by November accounted for 79% of tokens and 54% of spend—despite making only 21% of request generations.</li>
+  <li>Agentic requests average 86,200 tokens versus 3,500 for human keys, a 24× gap, with 99% of agentic usage being input tokens and 91% read from cache.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>The agentic inflection point is real and structural.</strong> Agents surpassed human token usage in February 2026 and now drive 79% of tokens. This isn&#x27;t a marginal shift—agentic keys average 112 turns per conversation versus 6 for humans, use tools in 80% of requests, and generate requests 24× longer. This fundamentally changes how AI infrastructure, pricing, and caching must be designed.</li>
+  <li><strong>Open-weight models achieved performance parity in agents, but not in revenue.</strong> Open-weight share of tokens flipped from 31% to 78%, yet closed-weight models still command ~75% of spend. The insight: developers adopt open-weight for cost-efficient volume, but pay premiums for frontier closed-weight capability—Moonshot&#x27;s Kimi K3 even priced above GPT-6.1 Sol per token.</li>
+  <li><strong>Cost efficiency became the industry&#x27;s organizing principle.</strong> The 84% price-per-token decline, the 91% agentic cache rate (up from 55%), and the divergence between 52× token growth and 8.4× spend growth reveal an industry optimizing relentlessly around the input/output/cached token price gap (uncached inputs cost ~8× cached; outputs ~28×).</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For CEOs, CTOs, and innovation directors, the report offers actionable strategic guidance. <strong>First, agentic architecture is now a competitive necessity, not an experiment.</strong> Leaders must redesign workflows around multi-turn, tool-using agents—which means investing in context engineering, caching strategies, and evaluation frameworks that measure agentic reliability, not just single-turn quality. <strong>Second, procurement strategy must become bimodal.</strong> The open/closed-weight split (78% of tokens, 25% of spend) suggests a portfolio approach: route high-volume, cost-sensitive workloads to open-weight models while reserving premium closed-weight models for tasks where capability justifies cost. <strong>Third, model churn demands organizational agility.</strong> With 84% of tokens flowing to models under three months old, rigid vendor lock-in is fatal; leaders need abstraction layers and rapid evaluation pipelines to capture capability gains as they arrive.</li>
+  <li>The key challenge is that cost management (tokenmaxxing) is fading as a driver—leaders must shift from &quot;how do we use less&quot; to &quot;how do we extract more value per token.&quot;</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The report has notable limitations. <strong>First, OpenRouter is not the whole market</strong>—as the authors concede, enterprise on-prem deployments, private clouds, and embedded/edge inference are invisible to this data, potentially skewing findings toward API-centric, developer-heavy usage. <strong>Second, the agentic classifier is behavioral, not identity-based</strong>; the authors acknowledge that &quot;human&quot; keys may include software handling simple tasks, meaning the agentic share could be even larger—or the human category is contaminated. <strong>Third, spend metrics may understate true economic value</strong>; price-per-token deflation doesn&#x27;t capture the value created by cheaper intelligence unlocking new use cases. <strong>Fourth, stealth models are excluded</strong>, potentially distorting competitive rankings. <strong>Fifth, the report lacks qualitative depth</strong>—it measures usage but not outcomes, user satisfaction, or failure rates.</li>
+  <li>Future research should examine agentic reliability, economic ROI per use case, and the sustainability of the caching-driven cost model.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The State of AI 2026 report documents a genuine inflection point: the agentic takeoff and open-weight maturation have fundamentally restructured the AI economy, with token volume exploding 25× while prices collapsed 84%.</li>
+  <li>For AI leaders, the strategic imperatives are clear—build agentic-native architectures, adopt bimodal procurement, and institutionalize rapid model adoption.</li>
+</ul>
+<a class="readlink" href="https://openrouter.ai/state-of-ai/2026">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a330">From Human-in-loop to Human-in-control</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article contends that public skepticism toward AI stems not from the technology itself but from unaccountable systems.</li>
+  <li>It opens by citing compelling data: only 42% of European companies actively supervise AI decisions, and 44% of U.S. executives admit deploying AI without sufficient oversight.</li>
+  <li>The core argument is that AI adoption is outpacing AI governance, creating serious business, legal, and ethical risks.</li>
+  <li>The proposed solution is a &quot;human-in-control&quot; framework built on three pillars: (1) strategic oversight rather than constant operational control, distinguishing between human-in-the-loop, human-on-the-loop, and human-in-control levels; (2) advanced HITL techniques including RLHF, preference-based learning, active learning, and thoughtful UX design that embed oversight into system learning; and (3) &quot;agents-in-the-loop,&quot; where human-supervised AI agents help supervise other agents, extending expert capacity.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>1. AI adoption is outpacing AI governance.</strong> The article&#x27;s most urgent finding is the governance gap—organizations are scaling models faster than they are scaling controls. With only 11% of U.S. executives having fully implemented responsible AI capabilities and just 2% meeting comprehensive standards, this point highlights a systemic vulnerability that threatens enterprise AI viability. <strong>2. Human oversight must shift from operational control to strategic supervision.</strong> The framework&#x27;s first pillar reframes the human role: instead of reviewing every output, humans set policies, thresholds, and escalation rules, intervening only at high-risk or ambiguous junctures. This preserves agility while maintaining accountability—a fundamental redesign of how oversight functions. <strong>3. Advanced techniques and agentic supervision enable scalable governance.</strong> The second and third pillars argue that modern oversight uses RLHF, preference learning, and active learning to shape model behavior continuously, while human-trained agents can supervise other agents. This addresses the resource-constraint problem—specialists are scarce—by concentrating human attention where it has maximum impact.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders, this framework offers a practical roadmap to reconcile autonomy with accountability.</li>
+  <li>CEOs and innovation directors can use the human-in-control model to answer a pressing board-level question: how do we scale AI without losing control?</li>
+  <li>The article&#x27;s tiered approach (in-the-loop, on-the-loop, in-control) gives leaders a vocabulary to define governance levels appropriate to risk, which is directly useful for regulatory compliance, particularly under the EU AI Act&#x27;s &quot;effective human oversight&quot; requirements.</li>
+  <li>CTOs can apply the technical pillars—embedding RLHF and active learning into development pipelines—to build oversight into system design rather than bolting it on afterward.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has notable limitations.</li>
+  <li>First, it relies heavily on vendor-commissioned or consultancy data (KPMG, PwC, McKinsey), which may carry selection bias toward promoting AI adoption.</li>
+  <li>Second, it presents the human-in-control framework as largely beneficial without critically examining its failure modes—for instance, the risk of &quot;automation complacency,&quot; where human supervisors become over-reliant on AI and fail to intervene effectively, or the challenge of determining which cases truly warrant human review.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The article makes a timely and valuable contribution by reframing human oversight as a strategic, scalable governance function rather than a manual bottleneck.</li>
+  <li>Its human-in-control framework—strategic oversight, advanced HITL techniques, and agentic supervision—offers AI leaders a practical path to balance autonomy with accountability.</li>
+</ul>
+<a class="readlink" href="https://drive.google.com/file/d/1hubuD8DNg6UuVzP1hreYzqGBfvWokVps/view">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a331">Unhobbling agent harnesses</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article&#x27;s central thesis is that agent harness engineering must evolve alongside model capability.</li>
+  <li>What was once &quot;just right&quot; structure for earlier models now &quot;over-constrains&quot; newer ones, shifting the optimal balance point.</li>
+  <li>The author identifies three categories of anti-patterns: (1) patching gaps models no longer have (verification rituals, redundant review steps, reasoning scaffolds), (2) telling Claude how to solve problems (fixed process guidance, narrow tools, mis-calibrated sub-agents), and (3) hiding or distorting resource signals (undersized token budgets, missing time signals, boosters).</li>
+  <li>Using a toy support-desk benchmark, the article quantifies the costs: verification rituals add ~23% cost, per-tool-call reviewers add ~89%, and mandatory sub-agent delegation adds ~55%, all without performance gains.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>The &quot;goldilocks zone&quot; of harness structure shifts with model capability</strong>: The optimal amount of harness structure is model-dependent. Structure that was essential for Claude Opus 4.5 becomes counterproductive for Opus 5.5, meaning harnesses must be continuously re-audited as models improve.</li>
+  <li><strong>Unnecessary structure adds cost without performance gains</strong>: The benchmark data is striking—verification rituals (+23% cost), redundant reviewers (+89%), and mandatory delegation (+55%) all inflate costs while delivering zero accuracy improvement. This challenges the common instinct to &quot;add more guardrails&quot; for safety and reliability.</li>
+  <li><strong>General tools and visible resource signals outperform prescriptive constraints</strong>: The Fermat&#x27;s Last Theorem formalization case study shows that giving agents a general SQL database (rather than a messaging tool) and letting them self-organize produced faster results with one-third the output tokens. Similarly, visible token/time budgets let Claude pace itself effectively, while hidden or undersized limits cause premature termination.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders—CTOs, innovation directors, and AI platform owners—this article offers a strategic reframing of agent engineering.</li>
+  <li>The key insight is that <strong>harness design is a moving target</strong>: structure that was justified for one model generation becomes technical debt for the next.</li>
+  <li>Leaders should institutionalize regular harness audits rather than treating prompts and workflows as static assets.</li>
+  <li>The cost implications are significant: eliminating obsolete verification rituals and redundant review steps can cut operational costs by 20–90% without sacrificing quality, directly improving unit economics for AI-powered services.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has several limitations.</li>
+  <li>First, the benchmark evidence is based on a <strong>toy support-desk benchmark</strong> with only 44–90 tickets—a narrow domain that may not generalize to complex, multi-step, or creative tasks where verification and review steps might still add value.</li>
+  <li>Second, the analysis is <strong>Anthropic-centric</strong>, focusing exclusively on Claude models; the findings may not transfer to other frontier models with different capability profiles.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>&quot;Unhobbling Agent Harnesses&quot; delivers a timely, data-backed argument that harness design must evolve with model capability, showing that obsolete structure adds cost without adding value.</li>
+  <li>Its key contributions—quantified anti-pattern costs, the FLT case study, and practical audit tooling—make it immediately actionable for AI leaders.</li>
+</ul>
+<a class="readlink" href="https://claude.dev/blog/unhobbling-agent-harnesses/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a332">How Mazda and OpenAI are rethinking automotive design with Astra</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article documents OpenAI&#x27;s Forward Deployed Engineers working alongside Mazda&#x27;s aerodynamics and crash safety teams to apply AI agents to automotive design problems.</li>
+  <li>Using Codex skills that incorporated Mazda&#x27;s design guidelines, Astra autonomously explored crash can geometries in Siemens NX, meshed models in HyperMesh, and ran crash simulations—ultimately finding a design that absorbed nearly twice the energy of a rectangular blank while weighing less.</li>
+  <li>For aerodynamics, Astra reshaped the face upper panel, achieving a 12.8% reduction in local pressure deficit, though whole-vehicle testing revealed that local gains could be offset by downstream effects.</li>
+  <li>This prompted a multi-agent approach where four teams of four agents collaboratively optimized a 2017 Mazda CX-5, achieving 9.3% lower drag.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Autonomous design iteration</strong>: Astra demonstrated the ability to autonomously explore design spaces, run simulations, analyze results, and iterate—finding a crash can that absorbed nearly twice the energy while weighing less. This shows AI can handle the full design-simulation-optimization loop, not just isolated tasks.</li>
+  <li><strong>Multi-agent collaboration for complex systems</strong>: The article highlights that optimizing whole vehicles requires evaluating component interactions, not just individual performance. Teams of agents working in parallel, sharing findings through a common message board, achieved 9.3% drag reduction—demonstrating that coordinated AI teams can tackle problems too complex for single agents.</li>
+  <li><strong>Surrogate models as accelerators</strong>: By training predictive models on simulation data, Astra reduced drag prediction error to under 1% and explored 1,200+ designs in hours rather than weeks. This shifts the bottleneck from simulation time to surrogate accuracy, introducing the challenge of knowing when to trust approximations versus investing in high-fidelity simulations.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders in manufacturing, automotive, and physical engineering, this article offers a concrete blueprint for AI adoption beyond software domains.</li>
+  <li>The key strategic insight is that AI&#x27;s value extends beyond task automation—it enables exploration of design spaces humans cannot practically cover, as Mazda&#x27;s engineers note.</li>
+  <li>Leaders should consider a phased approach: starting with well-defined components (crash cans, panels) before scaling to whole-system optimization.</li>
+  <li>The multi-agent framework provides a template for parallelizing complex engineering problems.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article is notably promotional, written by OpenAI itself, which limits its objectivity.</li>
+  <li>Key limitations include: (1) All performance claims are based on simulation, not physical prototypes—the crash can&#x27;s &quot;nearly twice the energy absorption&quot; and the 9.3% drag reduction remain unverified in real-world testing; (2) The article does not address computational costs, energy consumption, or the economic viability of these approaches at scale; (3) There is no discussion of failure cases, edge cases, or scenarios where Astra&#x27;s designs were rejected by engineers; (4) The surrogate model&#x27;s domain of validity is acknowledged but not quantified—we don&#x27;t know how far from training data the predictions remain reliable; (5) The article omits any discussion of intellectual property, liability, or regulatory considerations for AI-generated designs.</li>
+  <li>Future research should address physical validation of AI-optimized designs, cost-benefit analyses, and the development of robust uncertainty quantification for surrogate models.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>This article provides a compelling case study of AI&#x27;s potential to transform physical engineering, demonstrating autonomous design, multi-agent optimization, and surrogate-accelerated exploration.</li>
+  <li>Its significance lies in showing that frontier AI can move beyond software into the physical world, with measurable improvements in crash safety and aerodynamics.</li>
+</ul>
+<a class="readlink" href="https://openai.com/index/mazda-openai-automotive-design-astra/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a333">Attackers Have Found a New Target: Your Own AI</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The report finds that cyberattacks have intensified and now target AI systems themselves.</li>
+  <li>Fifty-nine percent of leaders report more successful attacks, 80% say attacks are more sophisticated, and 84% expect today&#x27;s most advanced AI attack capabilities to be used against them within a year.</li>
+  <li>Critically, 21% have already encountered manipulation of their own AI (prompt injection, poisoning, evasion) and 32% have experienced sensitive data exposure through their AI tools.</li>
+  <li>The defense picture is improving: 82% raised cybersecurity budgets, and funded programs to defend against AI-powered attacks more than doubled from 6% to 16%.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>AI is now the top business risk.</strong> AI jumped 18 percentage points to become the most critical business risk cited by leaders (31%), surpassing cost management and economic uncertainty—signaling a fundamental shift in executive risk perception.</li>
+  <li><strong>The offense-defense gap is narrowing but persists.</strong> Funded AI-defense programs more than doubled (6% to 16%), and organizations using AI for defense detect intrusions before impact more often (89% vs. 71%), yet the gap remains across all regions.</li>
+  <li><strong>Best-in-class organizations share five distinguishing practices.</strong> From AI inventorying (94% vs. 75%) to testing controls (67% vs. 31%) and operational containment (57% vs. 27%), these practices correlate strongly with security maturity and resilience.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For CEOs, CTOs, and innovation directors, the report offers a concrete, actionable playbook.</li>
+  <li>The &quot;see it, test it, stop it, own it&quot; framework translates directly into governance: leaders should mandate comprehensive AI inventorying (including shadow AI), commission realistic red-team testing of controls on high-access systems, fund and rehearse stop-and-recover exercises, and assign a single accountable executive who reports AI security status to the board quarterly.</li>
+  <li>The data on shadow AI (88%) underscores that leaders cannot secure what they cannot see—inventorying unapproved tools is a prerequisite.</li>
+  <li>The skills shortage (60%) suggests leaders should invest in training and retention, while the slow-controls challenge (71%) argues for streamlined approval processes.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The report relies entirely on self-reported survey data, which introduces response bias—leaders may overstate their maturity or underreport incidents.</li>
+  <li>The sample skews toward demand-side organizations (76%) and larger firms (42% above $1B revenue), limiting generalizability to SMBs.</li>
+  <li>The report treats &quot;AI&quot; as a monolithic category, failing to distinguish between generative AI assistants, autonomous agents, and traditional ML models, which have very different attack surfaces.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The BCG report provides a timely, data-driven assessment of the AI security landscape, confirming that attackers now target AI systems directly and that defensive maturity is becoming a competitive differentiator.</li>
+  <li>Its &quot;see it, test it, stop it, own it&quot; framework offers leaders a pragmatic path forward, while its identification of shadow AI, skills scarcity, and slow controls highlights persistent operational hurdles.</li>
+</ul>
+<a class="readlink" href="https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a334">Product Velocity is the New Pipeline</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article contends that before LLMs, software required large teams and years of effort, so product breadth itself was a durable competitive advantage.</li>
+  <li>AI has closed that window: an agent can now produce a working feature in days, eroding the protection that breadth once offered.</li>
+  <li>As a result, product velocity—how quickly a company converts engineering capacity into shipped, adopted, and paid-for product—has become the earliest signal of revenue growth, appearing in engineering data months before it reaches financials.</li>
+  <li>ICONIQ reports that across its portfolio, the median share of AI-generated committed code is 78%, and cites Anthropic&#x27;s acceleration from 1.3x code per engineer in Q1 2025 to 45x in Q3 2026, with revenue growing from $376M to $16.96B over the same span.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Product breadth is no longer a moat.</strong> AI agents can replicate features in days, so a head start no longer holds a market for years. Lasting advantage now comes from tackling larger problems and expanding into adjacent categories—not from the sheer scope of what&#x27;s already built.</li>
+  <li><strong>Product velocity is a measurable leading indicator.</strong> By joining AI coding logs (code written, reviews, tests, release timing) with usage and billing data, engineering can finally be measured on return like sales and marketing. The drop-off between funnel stages reveals exactly where bottlenecks live.</li>
+  <li><strong>The &quot;software factory&quot; model is the differentiator.</strong> The fastest teams share one path to production with built-in guardrails, opening the codebase to non-engineers. Ramp&#x27;s Inspect authors ~74% of merged PRs within 12 months; Quince lets PMs, marketers, and analysts ship production apps under governance tiers.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For CEOs and CTOs, the article reframes engineering from a cost center into an investment measured on return.</li>
+  <li>Leaders should adopt the six-stage funnel as a recurring board metric, tracking trends rather than snapshots, and hold engineering leaders accountable to velocity numbers the way sales leaders are held to bookings.</li>
+  <li>The bottom-up reading is operationally powerful: rising output with flat speed points to review/release bottlenecks; faster releases with flat adoption signals the team is shipping the wrong things; healthy adoption with weak revenue-per-team flags pricing or team bloat.</li>
+  <li>The strategic challenge is organizational.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article&#x27;s evidence base is narrow and self-referential: it draws on six ICONIQ portfolio companies and Anthropic, a company with exceptional model advantages that may not generalize.</li>
+  <li>The causal claim that velocity <em>drives</em> revenue (versus merely correlating with it) is asserted rather than demonstrated—fast teams may simply be better managed overall.</li>
+  <li>Quality metrics are underdeveloped; the article notes DORA&#x27;s limits but offers no robust substitute for measuring whether shipped code actually improves customer outcomes, and &quot;adoption&quot; is treated as a proxy without addressing retention or depth of use.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The article makes a compelling, timely case that product velocity has replaced product breadth as the earliest signal of revenue growth in the AI era, offering a concrete measurement framework and actionable leadership guidance.</li>
+  <li>Its significance lies in reframing engineering as a measurable investment and giving founders an early-warning system.</li>
+</ul>
+<a class="readlink" href="https://www.iconiq.com/growth/insights/product-velocity-is-the-new-pipeline?utm_source=x&amp;utm_medium=social&amp;utm_campaign=product-velocity-blog">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div><a class="toplink" href="2026-12-09.html">&larr; Wednesday, December 9, 2026</a> | <a class="toplink" href="index.html">All days</a></div>
+
+</div>
+<script>
+(function () {
+  var sizes = [17, 19, 21, 24, 27];
+  var idx = 1;
+  function apply() { document.body.style.fontSize = sizes[idx] + 'px'; }
+  var small = document.getElementById('btn-small');
+  var big = document.getElementById('btn-big');
+  if (small) { small.onclick = function () { if (idx > 0) { idx--; apply(); } }; }
+  if (big) { big.onclick = function () { if (idx < sizes.length - 1) { idx++; apply(); } }; }
+})();
+</script>
+</body>
+</html>
