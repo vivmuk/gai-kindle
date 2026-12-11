@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>GAI Insights — Friday, December 11, 2026</title>
+<style>
+  html { background: #ffffff; }
+  body {
+    margin: 0; padding: 0 16px 64px 16px;
+    background: #ffffff; color: #000000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px; line-height: 1.65;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 28px 0 4px 0; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 40px 0 10px 0; border-top: 3px solid #000000; padding-top: 22px; }
+  h3 { font-size: 21px; line-height: 1.35; margin: 34px 0 6px 0; }
+  h4 { font-size: 19px; margin: 20px 0 6px 0; }
+  ul { margin: 6px 0 14px 0; padding-left: 26px; }
+  li { margin: 0 0 10px 0; }
+  a { color: #003399; text-decoration: underline; }
+  .sub { font-size: 19px; margin: 0 0 6px 0; }
+  .readlink { display: inline-block; padding: 10px 4px; min-height: 44px; font-size: 19px; font-weight: bold; }
+  .toplink { display: inline-block; padding: 10px 4px; min-height: 44px; }
+  .contents a { display: block; padding: 9px 2px; min-height: 40px; }
+  .contents li { margin: 0 0 2px 0; }
+  .dayhead { border-top: 3px solid #000000; margin-top: 48px; padding-top: 10px; }
+  .art { border-top: 1px solid #000000; margin-top: 30px; padding-top: 8px; }
+  .sizer { margin: 18px 0 6px 0; }
+  .sizer button {
+    font-family: Georgia, serif; font-size: 19px;
+    padding: 10px 18px; margin: 0 8px 8px 0; min-height: 48px; min-width: 64px;
+    background: #ffffff; color: #000000; border: 2px solid #000000;
+  }
+  .note { border: 2px solid #000000; padding: 4px 16px 8px 16px; margin: 20px 0; }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #111111; color: #f2f2f2; }
+    a { color: #9db8ff; }
+    h2, .dayhead { border-top-color: #f2f2f2; }
+    .art { border-top-color: #f2f2f2; }
+    .note { border-color: #f2f2f2; }
+    .sizer button { background: #111111; color: #f2f2f2; border-color: #f2f2f2; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Friday, December 11, 2026</h1>
+<div class="sub">5 articles — GAI Insights, Kindle edition</div>
+<a class="toplink" href="index.html">&larr; All days</a>
+<h2 id="contents">Today's articles</h2>
+<div class="contents">
+<ul>
+  <li><a href="#a335">How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models</a></li>
+  <li><a href="#a336">Is Your Sales Team Built for the AI Era?</a></li>
+  <li><a href="#a337">How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router</a></li>
+  <li><a href="#a338">Your thoughts on AI</a></li>
+  <li><a href="#a339">Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI</a></li>
+</ul>
+</div>
+<div class="art">
+<h3 id="a335">How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article addresses a fundamental scaling problem: Meta operates numerous distinct ads ranking models, each with unique architectures, training data, and serving constraints.</li>
+  <li>When a new ML technique (e.g., architectural advancements like Wukong factorization layers or Interformer interaction networks) is proven on one model, it rarely transfers directly to others.</li>
+  <li>Manual adaptation by domain experts produces the best results but doesn&#x27;t scale, and compute constraints further limit how many technique-model combinations can be explored.</li>
+  <li>Meta&#x27;s solution combines standardization (template-driven model design that reduced per-model engineering time by 92% and shipped 5,000+ combinations) with AI agents that handle the judgment-heavy, non-deterministic work.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Standardization precedes automation</strong>: Meta&#x27;s template-driven approach (Standard Model Templates) organizes models into reusable building blocks, enabling techniques validated once at the template level to propagate automatically. This foundational step—reducing per-model engineering time by 92%—was a prerequisite for agent-driven scaling, demonstrating that automation amplifies standardization rather than replacing it.</li>
+  <li><strong>AI agents handle judgment calls, not just deterministic steps</strong>: The article emphasizes that agents take on non-deterministic decision-making—prioritizing techniques, diagnosing failures, navigating hyperparameter spaces, and managing compute capacity across hundreds of concurrent jobs. This represents a shift from rule-based automation to LLM-based reasoning combined with specialized ML tooling.</li>
+  <li><strong>Compute is a strategic constraint, not just engineering bandwidth</strong>: The authors frame propagation as a global optimization problem over a fixed compute budget. Agents monitor concurrent jobs, rank them by revenue importance and deadline proximity, and reclaim capacity from stalled runs—treating GPU allocation as a first-class strategic decision rather than an operational afterthought.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders (CEOs, CTOs, innovation directors), this article offers a replicable playbook for scaling ML innovation across heterogeneous systems.</li>
+  <li>The key strategic insight is that <strong>automation must be layered</strong>: standardization creates the substrate, automation handles deterministic steps, and AI agents add judgment where human expertise was previously the bottleneck.</li>
+  <li>Leaders should recognize that the combinatorial explosion of technique-model combinations is a common failure point in ML organizations—one that manual processes cannot outgrow.</li>
+  <li>The 3x productivity gain and $45M compute savings provide a compelling ROI narrative for justifying agent investments to boards and finance teams.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has notable limitations.</li>
+  <li>First, it presents largely positive results without deep discussion of failure modes, edge cases, or instances where agent-driven propagation underperformed manual adaptation—a selection bias common in engineering blog posts.</li>
+  <li>Second, the compute savings figures (&quot;median 4x reduction,&quot; &quot;$45M+&quot;) are presented for &quot;select combinations,&quot; which obscures variance and may not generalize across the full fleet.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>This article provides a valuable case study in operationalizing AI agents for enterprise-scale ML innovation.</li>
+  <li>Its core contribution is demonstrating a layered approach—standardization, automation, then agent-driven judgment—that converts a combinatorial scaling problem into a manageable, compute-optimized process.</li>
+</ul>
+<a class="readlink" href="https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a336">Is Your Sales Team Built for the AI Era?</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article argues that as AI agents absorb prospecting, outreach, and administrative tasks, the human seller&#x27;s role shifts toward higher-value activities: diagnosing customer needs, building trust, and shaping complex deals.</li>
+  <li>The authors identify four priorities for sales leaders.</li>
+  <li>First, <strong>Attract</strong>: hire for where sales is going—prioritizing curiosity, data literacy, adaptability, and critical reasoning over traditional industry experience, noting that AI-fluency job postings have risen roughly elevenfold since 2022.</li>
+  <li>Second, <strong>Amplify</strong>: use AI agents to narrow the gap between average and top performers by giving more sellers access to best-in-class insights, while involving frontline sellers in workflow design (strong transformations involve 21–30% of employees versus a typical 2%).</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Hiring must shift from experience to adaptability.</strong> The ideal candidate is no longer defined by industry tenure but by curiosity, data literacy, and critical reasoning—capabilities that must be tested directly through realistic scenario-based assessments, because AI fluency and adaptability postings have surged dramatically since 2022.</li>
+  <li><strong>AI narrows the performance gap but requires workflow redesign.</strong> Agents can elevate average sellers toward top-performer levels, but only if organizations clearly define which steps agents handle, which decisions sellers own, and when handoffs occur—and only if frontline sellers are involved in designing those workflows from the start.</li>
+  <li><strong>The skills pipeline is at risk.</strong> Because AI automates the very tasks junior sellers historically used to learn the craft, organizations must deliberately create new learning mechanisms—joint calls, deal reviews, and reasoning explanations from experienced sellers—or risk a hollowed-out talent pipeline.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For CEOs, CTOs, and innovation directors, the article reframes AI strategy as a human-capital problem rather than purely a technology problem.</li>
+  <li>The most actionable insight is that AI deployment success correlates with employee involvement and trust—companies investing in trust are nearly twice as likely to post 10%+ revenue growth.</li>
+  <li>Leaders should therefore treat sales transformation as a change-management initiative, not a tool rollout.</li>
+  <li>Strategically, this means: (1) redesigning hiring scorecards to weight adaptability and judgment; (2) reallocating manager spans of control to enable more coaching; and (3) restructuring compensation to reward team results alongside individual performance.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has several notable limitations.</li>
+  <li>First, it relies heavily on McKinsey research and anecdotal case studies (a homebuilder, a business services company), which may not generalize across industries, company sizes, or sales models (e.g., transactional vs. enterprise, B2B vs.</li>
+  <li>B2C).</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The article makes a compelling case that AI-era sales strategy is fundamentally a talent strategy.</li>
+  <li>Its four-part framework—Attract, Amplify, Advance, Anchor—provides a practical roadmap for leaders, while its emphasis on judgment, trust, and adaptability reframes AI as an amplifier of human capability rather than a replacement for it.</li>
+</ul>
+<a class="readlink" href="https://hbr.org/2026/12/is-your-sales-team-built-for-the-ai-era?ab=HP-latest-1">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a337">How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article argues that most teams waste AI spend by routing all coding tasks to the most capable frontier model—at Databricks, 82% of sessions ran on frontier models despite only 12% requiring that capability.</li>
+  <li>The authors propose Unity Gateway Smart Router, which dynamically routes tasks across model tiers based on task complexity, allowing frontier and cost-efficient models to collaborate within a single session.</li>
+  <li>Three design principles underpin the system: a continuous self-improving research agent loop that evaluates new models and discovers routing strategies (screening ~1.3 million ideas in one 40-hour run), optimization on real-world engineering tasks rather than saturated public benchmarks, and multi-AI compatibility with harnesses like Claude Code and Codex.</li>
+  <li>Results include a 50% cost reduction in production, a 94% lower cost-per-task versus Opus 5.5 on internal benchmarks, and superior performance on public benchmarks (Terminal-Bench 4.1, SWE Atlas Q&amp;A) at 71-87% lower cost.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>A new Pareto frontier for cost-quality tradeoffs</strong>: Smart Router scores 30.2 points above the cost-quality frontier at 71% lower cost than Opus 5.5, outperforming all tested models and competing routers. This demonstrates that routing is no longer a compromise but a superior strategy to single-model selection.</li>
+  <li><strong>Self-improving optimization loop</strong>: The research agent loop continuously evaluates newly released models (which now launch roughly every five days) and generates improved routing &quot;recipes,&quot; keeping the router perpetually current. This addresses the rapid obsolescence that plagues static routers.</li>
+  <li><strong>Real-world task optimization over public benchmarks</strong>: By building on replayable sessions from thousands of engineers&#x27; actual production work, the router avoids the saturation problem of public benchmarks and reflects genuine engineering complexity, including tool and MCP calls.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders, this article offers a concrete playbook for managing the fastest-growing cost center in modern engineering organizations.</li>
+  <li>The core strategic insight is that model selection should be treated as an ongoing optimization problem, not a one-time decision—the five-day model release cycle makes manual selection untenable.</li>
+  <li>Leaders should consider three implementation strategies: (1) establishing centralized routing infrastructure with admin-controlled model approval lists to balance cost, quality, and governance; (2) investing in telemetry that captures real engineering sessions to build organization-specific benchmarks rather than relying on generic public ones; and (3) adopting a continuous improvement mindset where routing strategies are treated as living artifacts that evolve with the model landscape.</li>
+  <li>The key challenge is organizational trust—engineers resist quality degradation, so the randomized crossover study design (each engineer as their own control) is a valuable template for validating changes before broad rollout.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has notable limitations.</li>
+  <li>First, it is a vendor-authored piece promoting a commercial product, so independent validation is absent; the benchmark comparisons and cost figures should be treated with appropriate skepticism.</li>
+  <li>Second, the internal benchmark is built from Databricks&#x27; own codebase and engineering workflows, which may not generalize to organizations with different tech stacks, domain complexity, or agent usage patterns.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The article makes a compelling case that intelligent model routing is the next major lever for AI cost management, offering a rare win-win: 50% cost reduction with no measurable quality loss.</li>
+  <li>Its emphasis on continuous self-improvement and real-world task optimization represents a mature, pragmatic approach to AI operations.</li>
+</ul>
+<a class="readlink" href="https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a338">Your thoughts on AI</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article synthesizes a massive global consultation on public expectations for AI, organized around a central finding: while the top global request to Anthropic was for <em>safer AI</em>, the top request in lower-income countries was for <em>better access</em>.</li>
+  <li>The piece is built largely on direct quotations that illustrate the lived realities of AI adoption—students learning more effectively with AI than in school, workers using AI to negotiate salaries and expose employer exploitation, individuals finding emotional support and even sobriety assistance, and others describing addiction, withdrawal symptoms, and the erosion of personal relationships.</li>
+  <li>The survey captures a profound ambivalence: AI is simultaneously described as a &quot;great equalizer&quot; that lifted people out of poverty and as a &quot;paywall on thinking&quot; that monetizes the last uncommodified human capacity.</li>
+  <li>It also surfaces geopolitical anxieties, with respondents questioning the Western-centric framing of AI development and calling for cooperation with China rather than racing against it.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>The access-safety divide is the defining global cleavage.</strong> While wealthy nations prioritize AI safety and alignment, lower-income countries overwhelmingly demand affordability and availability. This reveals that &quot;safety&quot; is a privilege of those who already have access—a critical insight for any global AI strategy.</li>
+  <li><strong>AI is generating measurable, tangible life improvements.</strong> The survey documents concrete outcomes: salary negotiations yielding $10k more, exposing a $3k tax error, detecting visa scams, and enabling career pivots out of poverty. These are not abstract promises but documented material gains, particularly for marginalized users.</li>
+  <li><strong>Dependence and psychological risk are emerging as first-order problems.</strong> Multiple respondents describe addiction, withdrawal anxiety, relationship strain, and the outsourcing of basic cognitive tasks (&quot;I haven&#x27;t written an email myself in 2 years&quot;). The article implicitly warns that AI&#x27;s benefits are shadowed by a new form of dependency that leaders must take seriously.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders—CEOs, CTOs, and innovation directors—the survey offers a strategic imperative to rethink product-market fit along economic lines.</li>
+  <li>The access-safety divide suggests that a one-size-fits-all global strategy is flawed: leaders should consider tiered pricing, free tiers, or subsidized access for emerging markets, recognizing that the fastest-growing user base may be in lower-income regions where AI is a lifeline rather than a luxury.</li>
+  <li>The data also challenges leaders to measure value in human outcomes, not just engagement metrics—the survey&#x27;s most compelling evidence is the concrete life changes users report.</li>
+  <li>Simultaneously, the addiction and dependency findings demand responsible design: session limits, friction for compulsive use, and features that encourage real-world action (as one user noted, Claude told him to log off and go boating with his wife).</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has notable limitations.</li>
+  <li>First, the survey methodology is opaque—we are not told how respondents were sampled, whether they were existing Claude users (which would bias results toward the already-adopted), or how the 490,074 figure was reached.</li>
+  <li>Self-selection likely skews toward AI enthusiasts, underrepresenting non-users and skeptics.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The Anthropic Institute survey is significant not for what it says about AI&#x27;s capabilities but for what it reveals about humanity&#x27;s relationship with AI at a pivotal moment.</li>
+  <li>Its core insight—that the world&#x27;s top ask is safety while the Global South&#x27;s top ask is access—should reframe how AI strategy is conceived globally.</li>
+</ul>
+<a class="readlink" href="https://institute.anthropic.com/your-thoughts-on-ai/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a339">Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI</h3>
+<a class="readlink" href="https://www.a16z.news/p/whose-revenue-is-it-tokens-credits">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div><a class="toplink" href="2026-12-10.html">&larr; Thursday, December 10, 2026</a> | <a class="toplink" href="index.html">All days</a></div>
+
+</div>
+<script>
+(function () {
+  var sizes = [17, 19, 21, 24, 27];
+  var idx = 1;
+  function apply() { document.body.style.fontSize = sizes[idx] + 'px'; }
+  var small = document.getElementById('btn-small');
+  var big = document.getElementById('btn-big');
+  if (small) { small.onclick = function () { if (idx > 0) { idx--; apply(); } }; }
+  if (big) { big.onclick = function () { if (idx < sizes.length - 1) { idx++; apply(); } }; }
+})();
+</script>
+</body>
+</html>
