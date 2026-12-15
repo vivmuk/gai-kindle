@@ -49,7 +49,7 @@
 <body>
 <div class="wrap">
 <h1>GAI Insights — Kindle Edition</h1>
-<div class="sub">Latest seven brief days: Friday, December 4, 2026 – Monday, December 14, 2026</div>
+<div class="sub">Latest seven brief days: Monday, December 7, 2026 – Tuesday, December 15, 2026</div>
 <ul>
   <li>37 articles across 7 days. Newest day first — tap a day to open just that day's summaries.</li>
   <li>No long paragraphs, no images, no heavy pages — built to load in the Kindle's basic browser.</li>
@@ -70,40 +70,40 @@
 </div>
 <h2 id="exec">Executive summary — the week in lessons</h2>
 <ul>
-  <li>How deliberately people use AI matters more for wellbeing than how much they use it, reframing the debate from screen time to quality of engagement. (Anthropic study)</li>
-  <li>Users who felt AI extended their capabilities reported higher wellbeing than those who felt resigned or dependent, making the empowering-versus-diminishing framing central. (Anthropic study)</li>
-  <li>Harness complexity should scale inversely with model capability—first-party harnesses win with weaker models, but Freehand dominates with frontier models. (Freehand)</li>
-  <li>Unnecessary harness structure adds cost without performance gains—verification rituals, redundant reviewers, and mandatory delegation inflate costs with zero accuracy improvement. (Unhobbling agent harnesses)</li>
-  <li>Before building an agent, rule out deterministic code, ML models, or single API calls, preventing the common failure of building agents for fully deterministic work. (Anthropic)</li>
-  <li>Reorganization, not technology, is the primary bottleneck—agentic AI payoffs depend on redesigning workflows, team structures, and processes. (Research)</li>
-  <li>AI-native disruption concentrates where ROI is immediate and operational risk is low, while systems of record stay protected by integration and switching costs. (Enterprise buying)</li>
-  <li>Cutting time-to-first-audio to 0.39 seconds transforms voice AI from a waiting game into genuinely conversational interaction, since latency is the primary adoption barrier. (Gemini 4 Live)</li>
-  <li>Pitting design against AI is a zero-sum mistake—AI needs design to be useful, differentiated, and trustworthy, so cutting design undermines the AI investment. (Design budgets)</li>
-  <li>Coupling decoy data with infrastructure-level refusal triggers stops agent misbehavior at the moment of contact rather than merely alerting afterward. (Honeytokens)</li>
-  <li>AI adoption is outpacing AI governance—with only 11% of executives having implemented responsible AI, organizations scale models faster than they scale controls. (Human-in-control)</li>
-  <li>Approval means little unless enforced at the moment an agent acts—placing checkpoints outside the agent&#x27;s code makes governance structurally enforced. (Hyland/AWS)</li>
-  <li>Cost efficiency became the industry&#x27;s organizing principle—an 84% price-per-token decline and a 91% agentic cache rate show relentless optimization around the price gap. (State of AI)</li>
-  <li>AI competition is reframing around cost-per-task rather than raw capability, making economic efficiency the decisive differentiator in model deployment. (Muse Ember)</li>
-  <li>Sparse attention and SSD offloading decouple model capability from hardware access, enabling frontier performance on constrained hardware. (MiniMax M4)</li>
-  <li>The valid tail, not the median request, must drive design—GenAI payloads span kilobytes to 200MB, requiring format-agnostic capture. (Netflix)</li>
-  <li>Lineage is a graph problem, not a documentation problem—modeling tables and pipelines as nodes enables queryable, dynamic traversal that scales beyond static diagrams. (CBA)</li>
-  <li>Standardization precedes automation—Meta&#x27;s template-driven approach reduced per-model engineering by 92%, and automation amplifies standardization rather than replacing it. (Meta)</li>
+  <li>The measurable decline of design leadership: The drop from ~40 to ~24 companies with senior design leaders on executive teams is a concrete, quantified signal of design&#x27;s diminishing strategic status—evidence that this is a systemic shift, not isolated cost-cutting.</li>
+  <li>Honeytokens as refusal strings transform detection into prevention. By coupling decoy data with infrastructure-level refusal triggers, the technique stops misbehavior at the moment of contact rather than merely alerting afterward—a meaningful upgrade over traditional honeytoken security.</li>
+  <li>Compute-Efficient Architecture: MSA2 and MFlashKV dramatically reduce HBM dependency through sparse attention and SSD offloading, enabling frontier performance on constrained hardware. This is significant because it decouples model capability from hardware access, a critical advantage in geopolitically constrained environments.</li>
+  <li>Efficiency through hybrid architecture: The combination of Gated DeltaNet, sparse attention, and MoE routing delivers frontier-level performance with only ~3.8B active parameters. This decoupling of total parameters from compute cost is the model&#x27;s core innovation, enabling high capability at dramatically reduced inference cost.</li>
+  <li>Rule out simpler solutions first: Before building an agent, teams should evaluate whether deterministic code, ML models, OR solvers, or single API calls would suffice. This prevents the common failure of building agents for fully deterministic work—a critical cost-saving insight.</li>
+  <li>The proxy as a consistent observation point: By capturing at the service mesh layer rather than within gateway applications, Netflix achieves uniform observability across APIs and providers without requiring every team to adopt the same logging library or schema. This architectural choice decouples observation from application implementation.</li>
+  <li>The visibility-control gap: Only 10% of companies capture nearly all agentic AI spending in formal cost reporting, and just 16% can forecast next quarter&#x27;s costs within 10%. This gap between what agents spend and what finance can see represents a systemic blind spot that will compound as agent deployment scales.</li>
+  <li>Agent orchestration with deterministic code boundaries: Carbon Arc deliberately uses deterministic code to control workflow order and GitHub writes, reserving agents for judgment calls. This preserves explainability—when agents owned orchestration, the team lost the ability to explain why a run behaved as it did. This hybrid approach is a critical design principle for production AI systems.</li>
+  <li>Governance as a Commons Problem: By applying Ostrom&#x27;s framework, the paper provides a principled theoretical foundation for AI swarm governance, moving beyond ad-hoc safety measures to a structured model of shared-resource management. This is significant because it offers a testable, generalizable framework rather than case-specific fixes.</li>
+  <li>Efficiency as a competitive frontier: The article reframes AI competition around cost-per-task rather than raw capability. Muse Ember 1.1&#x27;s positioning—highest score at lowest cost—signals that economic efficiency, not just benchmark supremacy, is becoming the decisive differentiator in model deployment.</li>
+  <li>Spatial intelligence and object isolation: The model&#x27;s ability to recognize and isolate individual objects within a scene represents a fundamental advance—moving from &quot;generate an image&quot; to &quot;edit precisely what I want.&quot; This transforms image models from novelty tools into precision instruments suitable for professional workflows.</li>
+  <li>Continual learning is world modeling, not weight updating. The core thesis is that expertise is best represented as an external, symbolic model of the job&#x27;s micro-world rather than encoded in model parameters. This preserves adaptivity and interpretability, since tacit, ever-changing rules (who signs off, how costs are coded) are captured in readable files and code. Its significance: it offers a fundamentally more sample-efficient path to specialization than fine-tuning or RL, which require demonstrations or resettable sandboxes that live jobs rarely provide.</li>
+  <li>Lineage is a graph problem, not a documentation problem. By modeling tables, columns, transformations, and pipelines as nodes and edges in a property graph, CBA enables on-demand traversal queries that scale far better than static diagrams. This reframing is significant because it treats lineage as a queryable, dynamic system rather than a static artifact that goes stale.</li>
+  <li>Ticketing systems as a universal communication primitive: Chase reframes a &quot;boring&quot; legacy tool as an elegant solution to agent communication, arguing that since ticketing systems solved human organizational communication, they naturally apply to agent coordination—a novel reframing that bridges enterprise software and frontier AI.</li>
+  <li>Open-weight accuracy leadership: Transcribe 2&#x27;s top ranking on the Open ASR Leaderboard demonstrates that open-weight models can now compete with or exceed proprietary systems, challenging the assumption that closed models are inherently superior for speech tasks.</li>
+  <li>The agentic inflection point is real and structural. Agents surpassed human token usage in February 2026 and now drive 79% of tokens. This isn&#x27;t a marginal shift—agentic keys average 112 turns per conversation versus 6 for humans, use tools in 80% of requests, and generate requests 24× longer. This fundamentally changes how AI infrastructure, pricing, and caching must be designed.</li>
+  <li>1. AI adoption is outpacing AI governance. The article&#x27;s most urgent finding is the governance gap—organizations are scaling models faster than they are scaling controls. With only 11% of U.S. executives having fully implemented responsible AI capabilities and just 2% meeting comprehensive standards, this point highlights a systemic vulnerability that threatens enterprise AI viability. 2. Human oversight must shift from operational control to strategic supervision. The framework&#x27;s first pillar reframes the human role: instead of reviewing every output, humans set policies, thresholds, and escalation rules, intervening only at high-risk or ambiguous junctures. This preserves agility while maintaining accountability—a fundamental redesign of how oversight functions. 3. Advanced techniques and agentic supervision enable scalable governance. The second and third pillars argue that modern oversight uses RLHF, preference learning, and active learning to shape model behavior continuously, while human-trained agents can supervise other agents. This addresses the resource-constraint problem—specialists are scarce—by concentrating human attention where it has maximum impact.</li>
+  <li>The &quot;goldilocks zone&quot; of harness structure shifts with model capability: The optimal amount of harness structure is model-dependent. Structure that was essential for Claude Opus 4.5 becomes counterproductive for Opus 5.5, meaning harnesses must be continuously re-audited as models improve.</li>
 </ul>
 <h2 id="days">Days — newest first</h2>
 <div class="contents">
 <ul>
-  <li><a href="2026-12-14.html">Monday, December 14, 2026 — 6 articles — newest</a></li>
+  <li><a href="2026-12-15.html">Tuesday, December 15, 2026 — 5 articles — newest</a></li>
+  <li><a href="2026-12-14.html">Monday, December 14, 2026 — 6 articles</a></li>
   <li><a href="2026-12-11.html">Friday, December 11, 2026 — 5 articles</a></li>
   <li><a href="2026-12-10.html">Thursday, December 10, 2026 — 6 articles</a></li>
   <li><a href="2026-12-09.html">Wednesday, December 9, 2026 — 6 articles</a></li>
   <li><a href="2026-12-08.html">Tuesday, December 8, 2026 — 5 articles</a></li>
   <li><a href="2026-12-07.html">Monday, December 7, 2026 — 4 articles</a></li>
-  <li><a href="2026-12-04.html">Friday, December 4, 2026 — 5 articles</a></li>
 </ul>
 </div>
 <h2>About this edition</h2>
 <ul>
-  <li>Summaries are drawn from the GAI Insights daily strategic briefs for December 4 – December 14, 2026.</li>
+  <li>Summaries are drawn from the GAI Insights daily strategic briefs for December 7 – December 15, 2026.</li>
   <li>This side keeps the latest seven brief days, one small page per day. Everything older, plus the full library, podcasts and playbooks, lives in the regular GAI Insights space.</li>
   <li>This index refreshes each morning after the new daily brief lands.</li>
 </ul>
