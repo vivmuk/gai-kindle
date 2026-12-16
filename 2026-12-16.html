@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>GAI Insights — Wednesday, December 16, 2026</title>
+<style>
+  html { background: #ffffff; }
+  body {
+    margin: 0; padding: 0 16px 64px 16px;
+    background: #ffffff; color: #000000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px; line-height: 1.65;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 28px 0 4px 0; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 40px 0 10px 0; border-top: 3px solid #000000; padding-top: 22px; }
+  h3 { font-size: 21px; line-height: 1.35; margin: 34px 0 6px 0; }
+  h4 { font-size: 19px; margin: 20px 0 6px 0; }
+  ul { margin: 6px 0 14px 0; padding-left: 26px; }
+  li { margin: 0 0 10px 0; }
+  a { color: #003399; text-decoration: underline; }
+  .sub { font-size: 19px; margin: 0 0 6px 0; }
+  .readlink { display: inline-block; padding: 10px 4px; min-height: 44px; font-size: 19px; font-weight: bold; }
+  .toplink { display: inline-block; padding: 10px 4px; min-height: 44px; }
+  .contents a { display: block; padding: 9px 2px; min-height: 40px; }
+  .contents li { margin: 0 0 2px 0; }
+  .dayhead { border-top: 3px solid #000000; margin-top: 48px; padding-top: 10px; }
+  .art { border-top: 1px solid #000000; margin-top: 30px; padding-top: 8px; }
+  .sizer { margin: 18px 0 6px 0; }
+  .sizer button {
+    font-family: Georgia, serif; font-size: 19px;
+    padding: 10px 18px; margin: 0 8px 8px 0; min-height: 48px; min-width: 64px;
+    background: #ffffff; color: #000000; border: 2px solid #000000;
+  }
+  .note { border: 2px solid #000000; padding: 4px 16px 8px 16px; margin: 20px 0; }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #111111; color: #f2f2f2; }
+    a { color: #9db8ff; }
+    h2, .dayhead { border-top-color: #f2f2f2; }
+    .art { border-top-color: #f2f2f2; }
+    .note { border-color: #f2f2f2; }
+    .sizer button { background: #111111; color: #f2f2f2; border-color: #f2f2f2; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Wednesday, December 16, 2026</h1>
+<div class="sub">6 articles — GAI Insights, Kindle edition</div>
+<a class="toplink" href="index.html">&larr; All days</a>
+<h2 id="contents">Today's articles</h2>
+<div class="contents">
+<ul>
+  <li><a href="#a351">Meet Skydive</a></li>
+  <li><a href="#a352">Everything Everywhere All at Once: AI’s Potential to Disrupt Knowledge Work and Create the Mother of All Tech Markets</a></li>
+  <li><a href="#a353">Breaking the Telco AI Glass Ceilings: How AT&amp;T Built Open Telco (OTel) 2.5 on Databricks</a></li>
+  <li><a href="#a354">How Pyl.Tech automated its project delivery governance with the Gemini agent</a></li>
+  <li><a href="#a355">Introducing a model router for Claude Enterprise</a></li>
+  <li><a href="#a356">Evidence from scaling agents at Anthropic</a></li>
+</ul>
+</div>
+<div class="art">
+<h3 id="a351">Meet Skydive</h3>
+<h4>What it says</h4>
+<ul>
+  <li>Skydive is OpenAI&#x27;s new interface that lets users operate their computers by simply speaking or typing instructions, with the AI seeing the screen, clicking, typing, and navigating apps in real time.</li>
+  <li>The core technical innovation is a rebuilt inference stack that streams a continuous live video feed of the desktop and audio tokens directly into the model, replacing the older screenshot-request-action loop.</li>
+  <li>This architectural change yields dramatic speed gains: response times are 17× faster on the Default tier and 26× faster on Fastest, and on the OSWorld 2.1 benchmark, Skydive completes tasks in roughly 2 minutes versus 11 minutes previously — over 5× faster, against a median human time of 1.6 hours.</li>
+  <li>The article details a redesigned real-time safety stack that blocks unsafe actions before they occur, emphasizes privacy (no screen or audio retention), and outlines usage limits across Pro and Business plans.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Architectural shift to continuous streaming</strong>: Skydive replaces the discrete screenshot-request-action loop with a live video and audio feed, giving the model continuous perception, temporal awareness, and dramatically faster response times (17–26×). This is the foundational enabler of the entire product.</li>
+  <li><strong>Radical speed improvements with maintained accuracy</strong>: On OSWorld 2.1, Skydive achieves similar accuracy to prior models but completes tasks in ~2 minutes versus 11, approaching human-level task speed (median human: 1.6 hours). This demonstrates that speed and intelligence can advance in parallel, not as trade-offs.</li>
+  <li><strong>A redesigned, real-time safety and privacy stack</strong>: Because Skydive operates so quickly, OpenAI rebuilt safeguards to check and block actions in real time, while committing to not storing screen images, video, or microphone audio. This addresses the heightened risk profile of autonomous, high-speed computer control.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders — CEOs, CTOs, and innovation directors — Skydive signals a strategic inflection point in human-computer interaction.</li>
+  <li>The product&#x27;s core lesson is that <strong>execution speed is now a competitive differentiator</strong>: leaders should evaluate whether their AI infrastructure can move from batch/turn-based processing to continuous, streaming architectures, as this directly impacts user experience and task throughput.</li>
+  <li>Skydive also demonstrates the value of <strong>human-in-the-loop design</strong> — the interface prioritizes user inputs, allows interruption, and pauses before irreversible actions — a model worth emulating for trust and adoption.</li>
+  <li>Strategically, leaders should consider how such capabilities reshape workforce productivity, software training (Skydive can teach users new tools via on-screen annotations), and accessibility (the article highlights use by disability advocates), opening new market segments.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article is primarily a product announcement and lacks critical evaluation.</li>
+  <li>It does not address <strong>error rates and failure modes</strong> in real-world, unstructured environments beyond the OSWorld benchmark, nor the consequences of errors at high speed — a fast mistake can cause more damage than a slow one.</li>
+  <li>The <strong>cost economics</strong> are only partially disclosed (usage-hour allowances), obscuring the true per-task cost and accessibility barriers.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>Skydive represents a pivotal advancement in AI-driven computer use, demonstrating that real-time, streaming architectures can deliver order-of-magnitude speed gains while maintaining accuracy and embedding robust safety.</li>
+  <li>Its significance lies not only in the product itself but in what it signals: the transition from AI as a conversational tool to AI as an autonomous, collaborative executor of human intent.</li>
+</ul>
+<a class="readlink" href="https://openai.com/index/meet-skydive/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a352">Everything Everywhere All at Once: AI’s Potential to Disrupt Knowledge Work and Create the Mother of All Tech Markets</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article&#x27;s central thesis is that AI&#x27;s evolution from copilots to autonomous agents marks a structural inflection point in how software creates value.</li>
+  <li>Rather than augmenting human labor, AI agents are beginning to complete work end-to-end across industries, opening a market an order of magnitude larger than traditional software.</li>
+  <li>The authors cite early evidence of value creation: AI-native companies are scaling faster with dramatically fewer employees than their internet-era predecessors, hyperscalers hold a combined $1.8 trillion revenue backlog, and enterprises report tangible productivity gains in coding and customer support.</li>
+  <li>The report also examines the massive capital requirements of the AI infrastructure buildout, noting that venture investors—historically focused on asset-light software—are now backing capital-intensive data centers and silicon.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>From tools to outcomes</strong>: The software industry is transitioning from selling workmanlike tools to selling completed work itself. This reframing expands the addressable market from $1.5 trillion (software) to $40 trillion (knowledge work), fundamentally changing how companies are valued and what they can charge.</li>
+  <li><strong>The infrastructure capital conundrum</strong>: Serving AI demand requires enormous capital, forcing hyperscalers to draw on cash reserves and new financing sources while venture investors pivot toward asset-heavy infrastructure. This marks a significant departure from the asset-light model that defined the last two decades of software investing.</li>
+  <li><strong>Blurring stack boundaries and the rise of owned intelligence</strong>: The lines between silicon, cloud, models, and applications are dissolving. Open-weight models allow application-layer companies to own and customize their intelligence, creating proprietary learning loops that become durable competitive advantages as features become easier to copy.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders—CEOs, CTOs, and innovation directors—the article offers several actionable insights.</li>
+  <li>First, it reframes strategic planning around outcome-based value rather than feature-based differentiation.</li>
+  <li>Leaders should evaluate whether their organizations can transition from selling tools to selling completed work, which requires rethinking pricing models, customer relationships, and internal workflows.</li>
+  <li>Second, the &quot;own your intelligence&quot; thesis suggests that application-layer companies should seriously consider open-weight models to build proprietary learning loops, rather than renting intelligence from closed providers.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article&#x27;s primary limitation is its perspective: it is written by venture investors with a vested interest in portraying AI as a massive, durable opportunity.</li>
+  <li>The analysis is notably one-sided, with minimal discussion of risks such as AI safety, regulatory intervention, energy constraints on data-center buildout, or the possibility of an AI investment bubble.</li>
+  <li>The $40 trillion knowledge-work market figure is asserted rather than rigorously derived, and the article does not address how much of that value will accrue to incumbents versus new entrants.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The article makes a compelling case that AI represents a structural shift from augmenting work to performing it, expanding the addressable market by an order of magnitude.</li>
+  <li>Its insights on owned intelligence, infrastructure capital dynamics, and the coming applications wave are strategically valuable for AI leaders.</li>
+</ul>
+<a class="readlink" href="https://www.battery.com/blog/state-of-ai-2026/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a353">Breaking the Telco AI Glass Ceilings: How AT&amp;T Built Open Telco (OTel) 2.5 on Databricks</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article argues that most telecom companies stall when moving AI from pilot to production due to two structural barriers.</li>
+  <li>First, general-purpose models don&#x27;t understand telecom&#x27;s specialized language, which is scattered across standards bodies like 3GPP, ETSI, ITU, GSMA, and O-RAN, plus the operational context of network operators.</li>
+  <li>Second, data and AI infrastructure live apart — data sits in silos across platforms and clouds, while models come with fragmented endpoints, keys, billing, and governance.</li>
+  <li>AT&amp;T breaks the first wall by training and open-sourcing telecom-specific foundation models (OTel), processing over 3 trillion tokens of synthetic and curated data generated from multiple open and frontier models.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Domain-specific models beat generic ones for expert-heavy work.</strong> OTel is trained on telecom standards and operational data that frontier labs lack access to, making it more accurate and trustworthy for telecom tasks. This validates the thesis that vertical foundation models are the path forward for regulated, specialized industries.</li>
+  <li><strong>Cloud-agnostic, governance-first infrastructure is the enabler.</strong> By using Unity Gateway as a governed access layer and Unity Catalog for lineage, AT&amp;T mixed models from multiple providers across Azure and AWS without committing to a single AI stack. This shows that multi-cloud AI is feasible when governance is built in from the start, not bolted on after.</li>
+  <li><strong>Open-sourcing creates industry-wide leverage.</strong> By releasing model weights, datasets, and benchmarks through the GSMA, AT&amp;T ensures every operator starts from a model that already speaks telecom, accelerating the entire industry rather than just one company.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders (CEOs, CTOs, innovation directors), this article offers a concrete playbook.</li>
+  <li>The most transferable lesson is the &quot;governed multi-model&quot; strategy: rather than betting on a single frontier model or cloud provider, leaders should build infrastructure that treats models as swappable components behind a unified governance layer.</li>
+  <li>This reduces vendor lock-in risk and cost volatility — a critical concern as GPU and API costs fluctuate.</li>
+  <li>The &quot;no re-platforming&quot; principle is equally strategic.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article is essentially a vendor case study, so it carries inherent bias — Databricks is showcasing its own platform, and AT&amp;T is promoting its open-source leadership.</li>
+  <li>Several gaps remain unaddressed.</li>
+  <li>First, there&#x27;s no discussion of the total cost of ownership: processing 3 trillion tokens across multiple frontier models is enormously expensive, and the article never quantifies the investment or its ROI.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>This article is significant because it demonstrates a viable path for domain-specific AI in a heavily regulated industry: open models, governed multi-cloud infrastructure, and synthetic data at scale.</li>
+  <li>Its main takeaways — that vertical models outperform generic ones for expert work, that governance must be built into the platform from day one, and that open-sourcing can create industry-wide leverage — are broadly applicable beyond telecom.</li>
+</ul>
+<a class="readlink" href="https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a354">How Pyl.Tech automated its project delivery governance with the Gemini agent</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article chronicles Pyl.Tech&#x27;s transformation of project delivery governance using Google Cloud&#x27;s Gemini agent.</li>
+  <li>Previously, co-founder and engineering director Jérémy Garreau manually reconciled data across HubSpot, CPQ, ERP, timesheet systems, BigQuery, Jira, and Google Workspace—a process that caused margin leakage through delayed detection of budget drift.</li>
+  <li>Pyl.Tech connected the Gemini agent to 20+ data sources via existing MCP servers on Cloud Run and built-in connectors, then captured Garreau&#x27;s governance process as a reusable &quot;delivery skill&quot; backed by scheduled tasks.</li>
+  <li>The workflow spans four phases: kickoff (creating folders, briefs, meetings), weekly runs (querying hours, flagging absences, detecting scope changes, computing burn rate), milestone invoicing (assembling billing packages for approval), and closeout (comparing quoted vs. actual margin).</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Margin leakage lives in system gaps, not individual systems.</strong> The core insight is that profitability erodes where data silos meet—between quotes, staffing plans, and timesheets. An agent that continuously reconciles these systems catches drift early, protecting an estimated 6% of project margin within three weeks. This reframes AI value from automation to proactive financial risk management.</li>
+  <li><strong>Process capture as a reusable &quot;skill&quot; eliminates orchestration code.</strong> By encoding governance as a skill backed by scheduled tasks and reusing existing MCP servers, Pyl.Tech deployed without writing new backend orchestration code. This dramatically lowers the barrier to entry, making agentic automation accessible to organizations with existing infrastructure.</li>
+  <li><strong>Deterministic guardrails are essential for financial AI.</strong> The architectural rule that &quot;the LLM never does financial math&quot; is the article&#x27;s most transferable principle. By routing calculations to Python scripts and BigQuery semantic layers, Pyl.Tech ensures accuracy, auditability, and trust—addressing the primary liability concern in AI-driven finance.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders (CEOs, CTOs, innovation directors), this case offers a pragmatic template for agentic transformation.</li>
+  <li>The key strategic lesson is to start with high-friction, high-value administrative processes rather than core decision-making.</li>
+  <li>Leaders should inventory existing MCP servers and connectors before building new infrastructure—Pyl.Tech&#x27;s reuse of existing systems was central to its speed and low cost.</li>
+  <li>The role-separated output model provides a governance framework for sensitive data, addressing compliance concerns that often stall AI adoption.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article is a vendor-published case study, so it carries inherent promotional bias and lacks independent validation.</li>
+  <li>Key gaps include: no discussion of failure modes, error rates, or edge cases where the agent misidentified scope changes or produced false alerts; no cost-benefit analysis of Gemini agent licensing versus the 6% margin protected; and limited detail on data governance, security, and compliance for handling financial data across 20+ sources.</li>
+  <li>The &quot;8 hours saved&quot; reflects only the director&#x27;s time, not the full team&#x27;s workload shift.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>Pyl.Tech&#x27;s case demonstrates that agentic AI&#x27;s most immediate enterprise value lies not in flashy generative outputs but in quietly closing operational gaps that erode profitability.</li>
+  <li>The combination of reusable skills, deterministic financial guardrails, and human-in-the-loop approval offers a mature, replicable governance model.</li>
+</ul>
+<a class="readlink" href="https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a355">Introducing a model router for Claude Enterprise</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article announces a model router that becomes the default &quot;Auto&quot; option in the model picker once enabled by an admin.</li>
+  <li>The system reads the first message of each new chat to classify the task and route it to the appropriate model: Haiku 5.5 for short, simple tasks (summarizing emails, extracting data, fixing grammar); Sonnet 5.5 for everyday work (drafting documents, updating records, finance tasks); and Opus 5.5 for multi-step or high-stakes work (data analysis, strategy and planning).</li>
+  <li>The router locks the model for the duration of a conversation to preserve prompt caching, which reduces input costs to roughly 5–10% of standard rates.</li>
+  <li>Anthropic reports the feature is roughly cost-neutral in testing, though organizations previously defaulting to smaller models may pay slightly more.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Task-based model matching</strong>: The router automatically classifies work by complexity and assigns Haiku, Sonnet, or Opus accordingly. This is significant because it replaces a manual decision that most users lack the expertise to make well, democratizing access to frontier models without exploding costs.</li>
+  <li><strong>Prompt caching as a routing constraint</strong>: The router deliberately keeps conversations on a single model to preserve the prompt cache, which cuts input costs to 5–10% of standard rates. This highlights how infrastructure economics—not just model capability—now shape AI product design decisions.</li>
+  <li><strong>Cost-neutrality with strategic reallocation</strong>: Rather than being a cost-saving tool, Auto redirects frontier-model spend toward work that benefits most. This reframes the value proposition from &quot;spend less&quot; to &quot;spend smarter,&quot; a meaningful shift in how enterprises should evaluate AI ROI.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For CTOs and innovation directors, the router offers a pragmatic answer to a governance dilemma: how to grant broad model access without uncontrolled spend.</li>
+  <li>Leaders can replace blunt controls (defaulting everyone to a small model or restricting frontier access) with a policy that automatically escalates capability where it&#x27;s warranted.</li>
+  <li>The opt-in, role-based rollout allows staged deployment—piloting with specific teams before organization-wide adoption.</li>
+  <li>The analytics page provides the visibility leaders need to justify spend and refine policy.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article is notably thin on technical detail.</li>
+  <li>It doesn&#x27;t explain the classification methodology, accuracy rates, or how the router handles ambiguous or multi-intent first messages.</li>
+  <li>There&#x27;s no discussion of potential biases—for instance, whether certain phrasing or domains (legal, medical, technical jargon) are systematically misrouted.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>The model router represents a maturation of enterprise AI strategy, shifting the conversation from &quot;which model&quot; to &quot;how to allocate intelligence efficiently.&quot; Its significance lies in normalizing the idea that model selection is an infrastructure concern, not an end-user burden.</li>
+  <li>While the article leaves technical details opaque and independent validation pending, the strategic direction is clear: the future of AI leadership lies in intelligent orchestration—balancing capability, cost, and governance at scale.</li>
+</ul>
+<a class="readlink" href="https://claude.com/resources/articles/auto-model-router">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a356">Evidence from scaling agents at Anthropic</h3>
+<h4>What it says</h4>
+<ul>
+  <li>The article reports that by October 2026, Anthropic&#x27;s most-used internal agent platform ran roughly 43,000 agents simultaneously versus about 5,300 employees, with three-quarters of agents working in teams of 10 or more.</li>
+  <li>The share of agent work requiring a person&#x27;s workweek or more grew from 4% to 70% between March and October, and open-ended tasks rose from 5% to 41% of collaborative sessions.</li>
+  <li>The central finding is a &quot;team scaling factor&quot;: larger agent teams reach a given performance level many times faster than smaller teams for only modest additional compute, though smaller teams can eventually match them given enough time.</li>
+  <li>In a life-sciences pilot, a 100-agent team matched a 10-agent team&#x27;s antibody design quality in half the time.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Agent teams scale predictably via a &quot;team scaling factor.&quot;</strong> Larger teams achieve target performance levels many times faster for marginal additional compute, offering a reliable lever for capability improvement—a significant departure from traditional compute-scaling paradigms.</li>
+  <li><strong>Agent work is shifting toward long-horizon, open-ended tasks.</strong> The jump from 4% to 70% of output on workweek-plus tasks signals agents are moving beyond narrow automation into sustained, complex problem-solving, including unsolved math problems and full software library rebuilds.</li>
+  <li><strong>Coordination is both the strength and the failure mode.</strong> Agents&#x27; ability to spin up, standardize, and communicate in seconds enables massive parallelism, but the permission-request pathology shows that poorly designed agent workflows can generate self-defeating bureaucracy that must be actively managed. ---</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For AI leaders, the article offers a concrete operational playbook. <strong>Strategy</strong>: Treat agent teams as a first-class scaling dimension—organize work into parallelizable agent teams and measure a &quot;team scaling factor&quot; to predict capability gains. <strong>Challenges</strong>: Leaders must design governance to prevent agent &quot;bureaucracy&quot; pathologies, establish human oversight checkpoints (e.g., approval for large database pulls), and manage the transition where agents outnumber employees 8:1. <strong>Opportunities</strong>: The findings suggest that compute-constrained organizations can substitute agent-team parallelism for raw model scale, and that scientific R&amp;D—as shown in the drug-development pilot—can be dramatically accelerated.</li>
+  <li>Leaders should also reconsider hiring and onboarding: agents ramp in days versus weeks for humans, reshaping workforce planning.</li>
+  <li>Crucially, leaders must develop new metrics, since message volume and code-merge rates overstate productivity; outcome-based evaluation is essential. ---.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article is self-reported by Anthropic, creating inherent bias—it showcases successes while the failure examples are anecdotal.</li>
+  <li>The &quot;team scaling factor&quot; is derived from internal tests modeled on AI R&amp;D, engineering, math, and science tasks, so external validity is unproven; the drug-development result is a single early pilot.</li>
+  <li>The time-estimation methodology relies on Claude judging its own work&#x27;s human-equivalent duration, a circular and potentially inflated measure.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>This article provides the most detailed empirical picture to date of AI agents operating at industrial scale, establishing agent-team parallelism as a predictable capability lever and revealing both its transformative potential and its failure modes.</li>
+  <li>Its significance lies in moving the AI strategy conversation from theoretical speculation to measurable operational evidence—while its self-reported nature and methodological circularities remind leaders to treat the findings as directional rather than definitive.</li>
+</ul>
+<a class="readlink" href="https://www.anthropic.com/institute/scaling-agents">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div><a class="toplink" href="2026-12-15.html">&larr; Tuesday, December 15, 2026</a> | <a class="toplink" href="index.html">All days</a></div>
+
+</div>
+<script>
+(function () {
+  var sizes = [17, 19, 21, 24, 27];
+  var idx = 1;
+  function apply() { document.body.style.fontSize = sizes[idx] + 'px'; }
+  var small = document.getElementById('btn-small');
+  var big = document.getElementById('btn-big');
+  if (small) { small.onclick = function () { if (idx > 0) { idx--; apply(); } }; }
+  if (big) { big.onclick = function () { if (idx < sizes.length - 1) { idx++; apply(); } }; }
+})();
+</script>
+</body>
+</html>
