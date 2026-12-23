@@ -49,7 +49,7 @@
 <body>
 <div class="wrap">
 <h1>GAI Insights — Kindle Edition</h1>
-<div class="sub">Latest seven brief days: Monday, December 14, 2026 – Tuesday, December 22, 2026</div>
+<div class="sub">Latest seven brief days: Tuesday, December 15, 2026 – Wednesday, December 23, 2026</div>
 <ul>
   <li>40 articles across 7 days. Newest day first — tap a day to open just that day's summaries.</li>
   <li>No long paragraphs, no images, no heavy pages — built to load in the Kindle's basic browser.</li>
@@ -70,40 +70,40 @@
 </div>
 <h2 id="exec">Executive summary — the week in lessons</h2>
 <ul>
-  <li>Cost-performance leadership: GPT-6.3 Astra achieves top scores on most benchmarks while being dramatically cheaper per task (e.g., 89.6% on Code Migration at $46.77 vs. Claude Fable 5.2&#x27;s 85.8% at $68.68). This cost efficiency is the strategic differentiator, making frontier capability accessible at scale.</li>
-  <li>Security is the primary production blocker. Security and compliance concerns doubled year-over-year to become the top obstacle, reflecting agents&#x27; deeper access to sensitive data (PII, CRM records, financial systems) and the proliferation of customer-facing agents. This signals that governance, not technical capability, now gates agent deployment.</li>
-  <li>Democratized development through MCP: By exposing all internal tools via a unified MCP Gateway, Uber enabled non-engineers to build production-grade apps. The significance is that the platform&#x27;s value derives less from the AI models themselves and more from the breadth and quality of tool access they can orchestrate.</li>
-  <li>One governed intelligence layer eliminates data drift. By consolidating data, metrics, and models on a single platform with shared definitions, Traackr solved the problem of conflicting versions of truth—the same metric now returns identical answers across API, exports, and AI assistants. This is foundational because AI is only as trustworthy as the data it consumes.</li>
-  <li>The Cost of Delay Has Collapsed: AI compresses ideation and execution timelines, so hesitation is itself an active bet that rivals won&#x27;t move. Chegg&#x27;s rapid market share loss demonstrates that waiting is no longer a safe strategy.</li>
-  <li>Runtime enforcement over static approval: The article&#x27;s central insight is that approval means little unless enforced at the moment an agent acts. By placing checkpoints outside the agent&#x27;s own code, governance doesn&#x27;t depend on the agent&#x27;s behavior or compliance—it&#x27;s structurally enforced. This addresses the fundamental gap between &quot;who approved this&quot; and &quot;what is actually running.&quot;</li>
-  <li>The automation feedback loop is the engine of acceleration. As AI models become more capable, they take over a rising share of AI research tasks, compounding progress. This positive feedback is the central mechanism that could push the field past diminishing returns and into exponential growth.</li>
-  <li>Skills as versioned knowledge: Workflow knowledge lives in modular Markdown skills, loaded only when needed, with immutable versioned bundles. This cut prompt size 25x and lets teams review agent instructions like code—a scalable pattern for multi-team agent governance.</li>
-  <li>Infrastructure control as a competitive moat: Self-hosting open models on dedicated TPUs eliminated throttling and latency spikes, achieving ~3x faster response times than managed APIs. This demonstrates that for real-time applications, owning the serving stack is a strategic differentiator, not just a cost decision.</li>
-  <li>Continuous, persistent conversation: The new Agent tab consolidates questions, plans, and background errands into one ongoing thread, eliminating the need to restart or switch modes. This is significant because it transforms the assistant from a transactional tool into a persistent, context-aware partner that remembers where the user left off.</li>
-  <li>Architectural shift to continuous streaming: Skydive replaces the discrete screenshot-request-action loop with a live video and audio feed, giving the model continuous perception, temporal awareness, and dramatically faster response times (17–26×). This is the foundational enabler of the entire product.</li>
-  <li>From tools to outcomes: The software industry is transitioning from selling workmanlike tools to selling completed work itself. This reframing expands the addressable market from $1.5 trillion (software) to $40 trillion (knowledge work), fundamentally changing how companies are valued and what they can charge.</li>
-  <li>Domain-specific models beat generic ones for expert-heavy work. OTel is trained on telecom standards and operational data that frontier labs lack access to, making it more accurate and trustworthy for telecom tasks. This validates the thesis that vertical foundation models are the path forward for regulated, specialized industries.</li>
-  <li>Margin leakage lives in system gaps, not individual systems. The core insight is that profitability erodes where data silos meet—between quotes, staffing plans, and timesheets. An agent that continuously reconciles these systems catches drift early, protecting an estimated 6% of project margin within three weeks. This reframes AI value from automation to proactive financial risk management.</li>
-  <li>Task-based model matching: The router automatically classifies work by complexity and assigns Haiku, Sonnet, or Opus accordingly. This is significant because it replaces a manual decision that most users lack the expertise to make well, democratizing access to frontier models without exploding costs.</li>
-  <li>Agent teams scale predictably via a &quot;team scaling factor.&quot; Larger teams achieve target performance levels many times faster for marginal additional compute, offering a reliable lever for capability improvement—a significant departure from traditional compute-scaling paradigms.</li>
-  <li>Productivity acceleration in AI-exposed industries: Since 2025, the most AI-exposed quarter of industries has seen productivity growth speed up by roughly 6 percentage points more than others. This is significant because it represents some of the first macro-level evidence that AI adoption correlates with measurable economic output gains.</li>
-  <li>A new inference paradigm: Decision models bypass autoregressive generation entirely, returning direct probability scores for predefined questions. This enables thousands of structured evaluations per second at negligible cost, fundamentally changing how AI can be embedded in high-throughput workflows.</li>
+  <li>The automation feedback loop, where AI models take over AI research tasks, is the engine that could push the field past diminishing returns into exponential growth (Acceleration analysis).</li>
+  <li>Versioning workflow knowledge as modular Markdown skills, loaded only when needed, cut prompt size 25x and lets teams review agent instructions like code (Grab).</li>
+  <li>Making data validation a first-class step—schema, row-count, and null-rate checks bound to a commit—closes the most-skipped manual step in CI (Grab).</li>
+  <li>Self-hosting open models on dedicated TPUs achieved ~3x faster responses than managed APIs, making infrastructure control a strategic moat, not just a cost decision (lemonflow).</li>
+  <li>Interposing deterministic guardrails before the LLM and separating reasoning from action is a robust pattern for reliability in production AI systems (lemonflow).</li>
+  <li>Replacing the screenshot-request-action loop with continuous video and audio streaming gave the model temporal awareness and 17–26x faster responses (Skydive).</li>
+  <li>Software is shifting from selling tools to selling completed work, expanding the addressable market from $1.5 trillion to $40 trillion (Mother of all tech markets).</li>
+  <li>Domain-specific models trained on proprietary operational data beat generic frontier models for expert-heavy, regulated industries (AT&amp;T).</li>
+  <li>Externalizing governance to the integration layer—MCP gateway, registry, CI/CD—so it survives framework migrations and can&#x27;t be overridden by the agent is the most transferable insight (BMW).</li>
+  <li>Routing all financial math to Python scripts and semantic layers—&quot;the LLM never does financial math&quot;—ensures accuracy and auditability in financial AI (Pyl.Tech).</li>
+  <li>A model router that classifies work by complexity and assigns Haiku, Sonnet, or Opus democratizes frontier access without exploding costs (Claude Enterprise).</li>
+  <li>Agent teams scale predictably via a &quot;team scaling factor,&quot; reaching target performance many times faster for marginal additional compute (Anthropic agents).</li>
+  <li>Transformation, not technology, is the scarce capability—the ability to execute organizational change is the true differentiator as AI commoditizes information processing (HBR).</li>
+  <li>Benchmarks are systematically flawed, not merely noisy, with concrete grader errors and contradictory prompts documented across the most-cited suites (Epoch AI).</li>
+  <li>AI&#x27;s democratization of offensive capability means small teams can now orchestrate sophisticated attacks previously requiring state-sponsored resources (Fraud economics).</li>
+  <li>Compute multipliers are the critical control point because algorithmic improvements that reduce compute needs cannot be recalled once shared (Anthropic safeguards).</li>
+  <li>A task&#x27;s intellectual difficulty is now a poor predictor of automation difficulty, reframing deployment as a systems-engineering problem rather than a capability problem (Computer architecture).</li>
+  <li>Friction is the organizing metric of programming history—each order-of-magnitude drop in the cost of turning intent into software expanded the addressable problem space (Software singularity).</li>
 </ul>
 <h2 id="days">Days — newest first</h2>
 <div class="contents">
 <ul>
-  <li><a href="2026-12-22.html">Tuesday, December 22, 2026 — 6 articles — newest</a></li>
+  <li><a href="2026-12-23.html">Wednesday, December 23, 2026 — 6 articles — newest</a></li>
+  <li><a href="2026-12-22.html">Tuesday, December 22, 2026 — 6 articles</a></li>
   <li><a href="2026-12-21.html">Monday, December 21, 2026 — 5 articles</a></li>
   <li><a href="2026-12-18.html">Friday, December 18, 2026 — 6 articles</a></li>
   <li><a href="2026-12-17.html">Thursday, December 17, 2026 — 6 articles</a></li>
   <li><a href="2026-12-16.html">Wednesday, December 16, 2026 — 6 articles</a></li>
   <li><a href="2026-12-15.html">Tuesday, December 15, 2026 — 5 articles</a></li>
-  <li><a href="2026-12-14.html">Monday, December 14, 2026 — 6 articles</a></li>
 </ul>
 </div>
 <h2>About this edition</h2>
 <ul>
-  <li>Summaries are drawn from the GAI Insights daily strategic briefs for December 14 – December 22, 2026.</li>
+  <li>Summaries are drawn from the GAI Insights daily strategic briefs for December 15 – December 23, 2026.</li>
   <li>This side keeps the latest seven brief days, one small page per day. Everything older, plus the full library, podcasts and playbooks, lives in the regular GAI Insights space.</li>
   <li>This index refreshes each morning after the new daily brief lands.</li>
 </ul>
