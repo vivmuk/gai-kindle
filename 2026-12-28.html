@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>GAI Insights — Monday, December 28, 2026</title>
+<style>
+  html { background: #ffffff; }
+  body {
+    margin: 0; padding: 0 16px 64px 16px;
+    background: #ffffff; color: #000000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px; line-height: 1.65;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 28px 0 4px 0; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 40px 0 10px 0; border-top: 3px solid #000000; padding-top: 22px; }
+  h3 { font-size: 21px; line-height: 1.35; margin: 34px 0 6px 0; }
+  h4 { font-size: 19px; margin: 20px 0 6px 0; }
+  ul { margin: 6px 0 14px 0; padding-left: 26px; }
+  li { margin: 0 0 10px 0; }
+  a { color: #003399; text-decoration: underline; }
+  .sub { font-size: 19px; margin: 0 0 6px 0; }
+  .readlink { display: inline-block; padding: 10px 4px; min-height: 44px; font-size: 19px; font-weight: bold; }
+  .toplink { display: inline-block; padding: 10px 4px; min-height: 44px; }
+  .contents a { display: block; padding: 9px 2px; min-height: 40px; }
+  .contents li { margin: 0 0 2px 0; }
+  .dayhead { border-top: 3px solid #000000; margin-top: 48px; padding-top: 10px; }
+  .art { border-top: 1px solid #000000; margin-top: 30px; padding-top: 8px; }
+  .sizer { margin: 18px 0 6px 0; }
+  .sizer button {
+    font-family: Georgia, serif; font-size: 19px;
+    padding: 10px 18px; margin: 0 8px 8px 0; min-height: 48px; min-width: 64px;
+    background: #ffffff; color: #000000; border: 2px solid #000000;
+  }
+  .note { border: 2px solid #000000; padding: 4px 16px 8px 16px; margin: 20px 0; }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #111111; color: #f2f2f2; }
+    a { color: #9db8ff; }
+    h2, .dayhead { border-top-color: #f2f2f2; }
+    .art { border-top-color: #f2f2f2; }
+    .note { border-color: #f2f2f2; }
+    .sizer button { background: #111111; color: #f2f2f2; border-color: #f2f2f2; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Monday, December 28, 2026</h1>
+<div class="sub">2 articles — GAI Insights, Kindle edition</div>
+<a class="toplink" href="index.html">&larr; All days</a>
+<h2 id="contents">Today's articles</h2>
+<div class="contents">
+<ul>
+  <li><a href="#a386">Magnific moves creative production from tools to agents with Claude</a></li>
+  <li><a href="#a387">Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</a></li>
+</ul>
+</div>
+<div class="art">
+<h3 id="a386">Magnific moves creative production from tools to agents with Claude</h3>
+<a class="readlink" href="https://claude.com/customers/magnific">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div class="art">
+<h3 id="a387">Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</h3>
+<h4>What it says</h4>
+<ul>
+  <li>Zuora operates an internal multi-agent platform called Ananta, where a CRE agent investigates telemetry anomalies across thousands of customer tenants, running 6–9 turns and 20–30 tool calls per session, and returning verdicts (P2, P3, P4, or no incident).</li>
+  <li>The company sought to replace its production model (Claude Sonnet 4.5) with Qwen3.6-27B, an open-weight model, to enable customization—but the base model only achieved 45.3% P2 recall.</li>
+  <li>The solution involved three steps: (1) building a replayable mock environment from ~6,000 production sessions, preserving 85% of P2 incident patterns; (2) using AgentCore optimization recommendations to improve the system prompt without retraining; and (3) running multi-turn RL in SageMaker AI using 3,098 training tasks and a Lambda-based reward function comparing verdicts against the production agent&#x27;s judgments.</li>
+  <li>Combined, prompt optimization and RL raised P2 recall from 55.6% to 95.7% offline and from 45.3% to 93.3% online, with all data remaining within Zuora&#x27;s AWS boundary.</li>
+</ul>
+<h4>Key points</h4>
+<ul>
+  <li><strong>Replayable mock environments unlock offline iteration</strong>: By reconstructing frozen database snapshots from production traces that mirror recorded SQL query results, Zuora enabled reproducible offline evaluation and RL training. This foundational step made every subsequent improvement measurable and low-risk, turning a live, ever-changing telemetry database into a static test bed.</li>
+  <li><strong>Prompt optimization and RL are complementary, not competing</strong>: Prompt optimization provided a fast, no-training 15–20% absolute recall improvement, while RL added another 20–30% by changing model weights to reward correct verdicts. The combined effect (95.7%) exceeded either technique alone, showing that input-level and weight-level interventions address different failure modes.</li>
+  <li><strong>Production traces can substitute for human-labeled data</strong>: Zuora used the production Sonnet 4.5 agent&#x27;s verdicts as a trusted reference, generating training tasks and reward signals without any human annotation. This &quot;distillation via RL&quot; approach significantly lowers the barrier to model customization, as the reward signal comes from an existing trusted system rather than expensive manual labeling.</li>
+</ul>
+<h4>What it means for leaders</h4>
+<ul>
+  <li>For CTOs and AI leaders, this article offers a pragmatic playbook for model optimization that balances cost, control, and performance.</li>
+  <li>The most valuable strategic insight is the emphasis on starting with a replayable environment—this principle applies broadly beyond this use case, enabling safe experimentation, regression testing, and continuous improvement across any production AI system.</li>
+  <li>Leaders should also note the data-sovereignty advantage: open-weight models fine-tuned within the company&#x27;s own cloud boundary offer an alternative to closed-model dependence, a key consideration for regulated industries.</li>
+  <li>The &quot;shadow agent&quot; deployment pattern is another transferable strategy, allowing new models to be validated against production traffic without risking user-facing outcomes.</li>
+</ul>
+<h4>Limits to keep in mind</h4>
+<ul>
+  <li>The article has several notable limitations.</li>
+  <li>First, the reward signal is circular: Qwen is trained to match Sonnet 4.5&#x27;s verdicts, so the &quot;P2 recall&quot; metric measures fidelity to the production model, not ground-truth correctness—if Sonnet 4.5 has systematic biases (e.g., over- or under-escalation), those are inherited.</li>
+  <li>The authors acknowledge results are agent- and dataset-specific but don&#x27;t address this epistemic circularity.</li>
+</ul>
+<h4>Bottom line</h4>
+<ul>
+  <li>This article provides a practical, well-executed demonstration of a complete agent optimization loop, offering three transferable lessons: prioritize replayable environments, combine prompt optimization with RL for compounding gains, and leverage production traces as a substitute for human labels.</li>
+  <li>Its significance lies in showing that high-performing, customized, open-weight agents are achievable within an organization&#x27;s data boundary—a template with broad strategic implications for AI leaders.</li>
+</ul>
+<a class="readlink" href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/">Read the original article &rarr;</a>
+<a class="toplink" href="#contents">&uarr; Back to top</a>
+</div>
+<div><a class="toplink" href="2026-12-23.html">&larr; Wednesday, December 23, 2026</a> | <a class="toplink" href="index.html">All days</a></div>
+
+</div>
+<script>
+(function () {
+  var sizes = [17, 19, 21, 24, 27];
+  var idx = 1;
+  function apply() { document.body.style.fontSize = sizes[idx] + 'px'; }
+  var small = document.getElementById('btn-small');
+  var big = document.getElementById('btn-big');
+  if (small) { small.onclick = function () { if (idx > 0) { idx--; apply(); } }; }
+  if (big) { big.onclick = function () { if (idx < sizes.length - 1) { idx++; apply(); } }; }
+})();
+</script>
+</body>
+</html>
